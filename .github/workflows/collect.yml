@@ -93,7 +93,7 @@ jobs:
             wait=$(( 900 + RANDOM % 300 ))
             echo "caught up with today's plan: heartbeat run in $((wait / 60)) min"
           else
-            wait=$(( 480 + RANDOM % 360 ))
+            wait=$(( 420 + RANDOM % 120 ))
             echo "still $behind slot(s) behind: next run in $((wait / 60)) min"
           fi
           sleep "$wait"
