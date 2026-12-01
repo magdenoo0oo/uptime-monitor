@@ -82,16 +82,20 @@ jobs:
       # next run itself (GITHUB_TOKEN may trigger workflow_dispatch) after a short random wait. The chain stops as
       # soon as it has caught up.
       - name: Chain the next run while today's plan is behind
-        if: steps.push.outputs.pushed == 'true'
+        if: steps.plan.outcome == 'success'
         env:
           GH_TOKEN: ${{ github.token }}
           TARGET: ${{ steps.plan.outputs.target }}
           DONE: ${{ steps.plan.outputs.done }}
         run: |
           behind=$(( ${TARGET:-0} - ${DONE:-0} - 1 ))
-          if [ "$behind" -lt 1 ]; then echo "caught up with today's plan"; exit 0; fi
-          wait=$(( 480 + RANDOM % 360 ))
-          echo "still $behind slot(s) behind: next run in $((wait / 60)) min"
+          if [ "$behind" -lt 1 ]; then
+            wait=$(( 900 + RANDOM % 300 ))
+            echo "caught up with today's plan: heartbeat run in $((wait / 60)) min"
+          else
+            wait=$(( 480 + RANDOM % 360 ))
+            echo "still $behind slot(s) behind: next run in $((wait / 60)) min"
+          fi
           sleep "$wait"
           gh workflow run collect.yml --ref main -f force=false
 
