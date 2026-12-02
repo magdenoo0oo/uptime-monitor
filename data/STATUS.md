@@ -4,15 +4,15 @@ Checked 20–30 times a day by [`collect.yml`](../.github/workflows/collect.yml)
 (exponential-backoff retries before a site counts as down). **Up** = the server answered with a status below 500
 within 15 s. Probes run from GitHub Actions runners (outside Egypt), so sites that block foreign traffic aren't listed.
 
-_Last check: 2026-12-02T14:06:49Z_
+_Last check: 2026-12-02T15:02:43Z_
 
 |  | Site | Category | Today | 7 days | 30 days | p95 (7d) |
 |---|---|---|---|---|---|---|
-| 🟢 | Central Bank of Egypt | Banks | 100% | 100% | 100% | 672 ms |
+| 🟢 | Central Bank of Egypt | Banks | 100% | 100% | 100% | 680 ms |
 | 🟢 | National Bank of Egypt | Banks | 100% | 100% | 100% | 1466 ms |
-| 🟢 | Banque Misr | Banks | 86.67% | 98.71% | 98.20% | 3203 ms |
+| 🟢 | Banque Misr | Banks | 87.50% | 98.72% | 98.21% | 3203 ms |
 | 🟢 | CIB | Banks | 100% | 100% | 99.74% | 3560 ms |
-| 🔴 | Fawry | Payments | 93.33% | 99.36% | 98.46% | 3853 ms |
+| 🟢 | Fawry | Payments | 93.75% | 99.36% | 98.47% | 3853 ms |
 | 🔴 | Digital Egypt | Government | 0.00% | 0.00% | 0.26% | — |
 | 🟢 | Egyptian Tax Authority | Government | 100% | 100% | 98.72% | 2738 ms |
 | 🟢 | CAPMAS | Government | 100% | 100% | 100% | 3244 ms |
@@ -30,7 +30,7 @@ _Last check: 2026-12-02T14:06:49Z_
 
 | Site | Started (UTC) | Resolved (UTC) | Cause |
 |---|---|---|---|
-| Fawry | 2026-12-02T14:06:49Z | ongoing | Connect Timeout Error (attempted address: fawry.com:443, timeout: 10000ms) |
+| Fawry | 2026-12-02T14:06:49Z | 2026-12-02T15:02:43Z | Connect Timeout Error (attempted address: fawry.com:443, timeout: 10000ms) |
 | Banque Misr | 2026-12-02T10:55:13Z | 2026-12-02T12:59:11Z | Connect Timeout Error (attempted address: www.banquemisr.com:443, timeout: 10000ms) |
 | Digital Egypt | 2026-11-25T21:08:40Z | ongoing | Connect Timeout Error (attempted address: digital.gov.eg:443, timeout: 10000ms) |
 | Vodafone Egypt | 2026-11-25T20:54:25Z | 2026-11-25T21:08:40Z | Unexpected status 555 |
