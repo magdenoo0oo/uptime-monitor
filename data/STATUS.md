@@ -4,20 +4,20 @@ Checked 20–30 times a day by [`collect.yml`](../.github/workflows/collect.yml)
 (exponential-backoff retries before a site counts as down). **Up** = the server answered with a status below 500
 within 15 s. Probes run from GitHub Actions runners (outside Egypt), so sites that block foreign traffic aren't listed.
 
-_Last check: 2026-12-02T12:06:12Z_
+_Last check: 2026-12-02T12:59:11Z_
 
 |  | Site | Category | Today | 7 days | 30 days | p95 (7d) |
 |---|---|---|---|---|---|---|
 | 🟢 | Central Bank of Egypt | Banks | 100% | 100% | 100% | 672 ms |
 | 🟢 | National Bank of Egypt | Banks | 100% | 100% | 100% | 1466 ms |
-| 🔴 | Banque Misr | Banks | 84.61% | 98.69% | 98.20% | 3203 ms |
+| 🟢 | Banque Misr | Banks | 85.71% | 98.70% | 98.20% | 3203 ms |
 | 🟢 | CIB | Banks | 100% | 100% | 99.74% | 3560 ms |
-| 🟢 | Fawry | Payments | 100% | 100% | 98.71% | 3853 ms |
+| 🟢 | Fawry | Payments | 100% | 100% | 98.72% | 3853 ms |
 | 🔴 | Digital Egypt | Government | 0.00% | 0.00% | 0.26% | — |
-| 🟢 | Egyptian Tax Authority | Government | 100% | 100% | 98.71% | 2738 ms |
+| 🟢 | Egyptian Tax Authority | Government | 100% | 100% | 98.72% | 2738 ms |
 | 🟢 | CAPMAS | Government | 100% | 100% | 100% | 3244 ms |
-| 🟢 | Vodafone Egypt | Telecom | 100% | 100% | 99.48% | 3285 ms |
-| 🟢 | Orange Egypt | Telecom | 100% | 100% | 100% | 3172 ms |
+| 🟢 | Vodafone Egypt | Telecom | 100% | 100% | 99.49% | 3285 ms |
+| 🟢 | Orange Egypt | Telecom | 100% | 100% | 100% | 3321 ms |
 | 🟢 | e& Egypt | Telecom | 100% | 100% | 99.74% | 3281 ms |
 | 🟢 | WE (Telecom Egypt) | Telecom | 100% | 100% | 100% | 5721 ms |
 | 🟢 | EgyptAir | Travel | 100% | 100% | 100% | 3397 ms |
@@ -30,7 +30,7 @@ _Last check: 2026-12-02T12:06:12Z_
 
 | Site | Started (UTC) | Resolved (UTC) | Cause |
 |---|---|---|---|
-| Banque Misr | 2026-12-02T10:55:13Z | ongoing | Connect Timeout Error (attempted address: www.banquemisr.com:443, timeout: 10000ms) |
+| Banque Misr | 2026-12-02T10:55:13Z | 2026-12-02T12:59:11Z | Connect Timeout Error (attempted address: www.banquemisr.com:443, timeout: 10000ms) |
 | Digital Egypt | 2026-11-25T21:08:40Z | ongoing | Connect Timeout Error (attempted address: digital.gov.eg:443, timeout: 10000ms) |
 | Vodafone Egypt | 2026-11-25T20:54:25Z | 2026-11-25T21:08:40Z | Unexpected status 555 |
 | Vodafone Egypt | 2026-11-23T13:04:30Z | 2026-11-23T22:45:45Z | Connect Timeout Error (attempted address: web.vodafone.com.eg:443, timeout: 10000ms) |
