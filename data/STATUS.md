@@ -4,15 +4,15 @@ Checked 20–30 times a day by [`collect.yml`](../.github/workflows/collect.yml)
 (exponential-backoff retries before a site counts as down). **Up** = the server answered with a status below 500
 within 15 s. Probes run from GitHub Actions runners (outside Egypt), so sites that block foreign traffic aren't listed.
 
-_Last check: 2026-12-03T02:20:42Z_
+_Last check: 2026-12-03T03:15:00Z_
 
 |  | Site | Category | Today | 7 days | 30 days | p95 (7d) |
 |---|---|---|---|---|---|---|
 | 🟢 | Central Bank of Egypt | Banks | 100% | 100% | 100% | 672 ms |
 | 🟢 | National Bank of Egypt | Banks | 100% | 100% | 100% | 1397 ms |
-| 🟢 | Banque Misr | Banks | 100% | 98.58% | 98.26% | 3218 ms |
+| 🟢 | Banque Misr | Banks | 100% | 98.59% | 98.26% | 3203 ms |
 | 🟢 | CIB | Banks | 100% | 100% | 99.75% | 3395 ms |
-| 🟢 | Fawry | Payments | 100% | 99.29% | 98.51% | 3853 ms |
+| 🟢 | Fawry | Payments | 100% | 99.30% | 98.51% | 3853 ms |
 | 🔴 | Digital Egypt | Government | 0.00% | 0.00% | 0.25% | — |
 | 🟢 | Egyptian Tax Authority | Government | 100% | 100% | 98.76% | 2694 ms |
 | 🟢 | CAPMAS | Government | 100% | 100% | 100% | 3244 ms |
