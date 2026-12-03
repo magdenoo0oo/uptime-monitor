@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03T12:16:38Z",
+  "checkedAt": "2026-12-03T12:33:12Z",
   "sites": [
     {
       "id": "cbe",
@@ -9,7 +9,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 570,
+      "responseTimeMs": 446,
       "error": null,
       "attempts": 1
     },
@@ -21,7 +21,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 302,
-      "responseTimeMs": 1217,
+      "responseTimeMs": 956,
       "error": null,
       "attempts": 1
     },
@@ -33,7 +33,7 @@
       "status": "up",
       "since": "2026-12-02T12:59:11Z",
       "statusCode": 200,
-      "responseTimeMs": 2172,
+      "responseTimeMs": 1760,
       "error": null,
       "attempts": 1
     },
@@ -45,7 +45,7 @@
       "status": "up",
       "since": "2026-11-19T18:23:55Z",
       "statusCode": 200,
-      "responseTimeMs": 2886,
+      "responseTimeMs": 2263,
       "error": null,
       "attempts": 1
     },
@@ -57,7 +57,7 @@
       "status": "up",
       "since": "2026-12-02T15:02:43Z",
       "statusCode": 301,
-      "responseTimeMs": 2422,
+      "responseTimeMs": 2370,
       "error": null,
       "attempts": 1
     },
@@ -81,7 +81,7 @@
       "status": "up",
       "since": "2026-11-22T17:48:57Z",
       "statusCode": 301,
-      "responseTimeMs": 1888,
+      "responseTimeMs": 1529,
       "error": null,
       "attempts": 1
     },
@@ -95,7 +95,7 @@
       "statusCode": null,
       "responseTimeMs": null,
       "error": "Connect Timeout Error (attempted address: www.capmas.gov.eg:443, timeout: 10000ms)",
-      "attempts": 3
+      "attempts": 1
     },
     {
       "id": "vodafone",
@@ -105,7 +105,7 @@
       "status": "up",
       "since": "2026-11-25T21:08:40Z",
       "statusCode": 302,
-      "responseTimeMs": 2689,
+      "responseTimeMs": 1884,
       "error": null,
       "attempts": 1
     },
@@ -117,7 +117,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 301,
-      "responseTimeMs": 2490,
+      "responseTimeMs": 1978,
       "error": null,
       "attempts": 1
     },
@@ -129,7 +129,7 @@
       "status": "up",
       "since": "2026-11-18T18:52:45Z",
       "statusCode": 301,
-      "responseTimeMs": 2954,
+      "responseTimeMs": 2196,
       "error": null,
       "attempts": 1
     },
@@ -141,7 +141,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 5634,
+      "responseTimeMs": 2529,
       "error": null,
       "attempts": 1
     },
@@ -153,7 +153,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 302,
-      "responseTimeMs": 2868,
+      "responseTimeMs": 1875,
       "error": null,
       "attempts": 1
     },
@@ -165,7 +165,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 403,
-      "responseTimeMs": 2558,
+      "responseTimeMs": 1967,
       "error": null,
       "attempts": 1
     },
@@ -177,7 +177,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 2771,
+      "responseTimeMs": 2479,
       "error": null,
       "attempts": 1
     },
@@ -189,9 +189,9 @@
       "status": "up",
       "since": "2026-11-18T18:42:01Z",
       "statusCode": 200,
-      "responseTimeMs": 12808,
+      "responseTimeMs": 1986,
       "error": null,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "id": "cairo-university",
@@ -201,7 +201,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 3976,
+      "responseTimeMs": 2924,
       "error": null,
       "attempts": 1
     }
