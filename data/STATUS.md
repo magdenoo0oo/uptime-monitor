@@ -4,18 +4,18 @@ Checked 20–30 times a day by [`collect.yml`](../.github/workflows/collect.yml)
 (exponential-backoff retries before a site counts as down). **Up** = the server answered with a status below 500
 within 15 s. Probes run from GitHub Actions runners (outside Egypt), so sites that block foreign traffic aren't listed.
 
-_Last check: 2026-12-08T16:19:05Z_
+_Last check: 2026-12-08T17:11:02Z_
 
 |  | Site | Category | Today | 7 days | 30 days | p95 (7d) |
 |---|---|---|---|---|---|---|
 | 🟢 | Central Bank of Egypt | Banks | 100% | 100% | 100% | 753 ms |
 | 🟢 | National Bank of Egypt | Banks | 100% | 100% | 100% | 1413 ms |
-| 🟢 | Banque Misr | Banks | 100% | 98.84% | 98.72% | 2756 ms |
+| 🟢 | Banque Misr | Banks | 100% | 98.85% | 98.72% | 2756 ms |
 | 🟢 | CIB | Banks | 100% | 100% | 99.82% | 3297 ms |
-| 🟢 | Fawry | Payments | 100% | 99.42% | 98.91% | 3943 ms |
-| 🔴 | Digital Egypt | Government | 0.00% | 0.58% | 0.36% | 1314 ms |
+| 🔴 | Fawry | Payments | 95.45% | 98.85% | 98.72% | 3943 ms |
+| 🔴 | Digital Egypt | Government | 0.00% | 0.57% | 0.36% | 1314 ms |
 | 🟢 | Egyptian Tax Authority | Government | 100% | 100% | 99.09% | 2426 ms |
-| 🟢 | CAPMAS | Government | 100% | 68.79% | 90.15% | 2794 ms |
+| 🟢 | CAPMAS | Government | 100% | 68.97% | 90.16% | 2766 ms |
 | 🟢 | Vodafone Egypt | Telecom | 100% | 100% | 99.64% | 2745 ms |
 | 🟢 | Orange Egypt | Telecom | 100% | 100% | 100% | 3279 ms |
 | 🟢 | e& Egypt | Telecom | 100% | 100% | 99.82% | 3098 ms |
@@ -30,6 +30,7 @@ _Last check: 2026-12-08T16:19:05Z_
 
 | Site | Started (UTC) | Resolved (UTC) | Cause |
 |---|---|---|---|
+| Fawry | 2026-12-08T17:11:02Z | ongoing | Timeout after 15000ms |
 | Digital Egypt | 2026-12-05T12:06:28Z | ongoing | Connect Timeout Error (attempted address: digital.gov.eg:443, timeout: 10000ms) |
 | CAPMAS | 2026-12-03T12:16:38Z | 2026-12-05T13:49:48Z | Connect Timeout Error (attempted address: www.capmas.gov.eg:443, timeout: 10000ms) |
 | Fawry | 2026-12-02T14:06:49Z | 2026-12-02T15:02:43Z | Connect Timeout Error (attempted address: fawry.com:443, timeout: 10000ms) |
@@ -44,4 +45,3 @@ _Last check: 2026-12-08T16:19:05Z_
 | Fawry | 2026-11-21T21:50:50Z | 2026-11-21T22:03:26Z | Timeout after 15000ms |
 | Banque Misr | 2026-11-21T10:04:40Z | 2026-11-21T10:16:30Z | Connect Timeout Error (attempted address: www.banquemisr.com:443, timeout: 10000ms) |
 | Banque Misr | 2026-11-21T09:19:43Z | 2026-11-21T09:42:15Z | Connect Timeout Error (attempted address: www.banquemisr.com:443, timeout: 10000ms) |
-| Banque Misr | 2026-11-21T08:54:21Z | 2026-11-21T09:07:22Z | Connect Timeout Error (attempted address: www.banquemisr.com:443, timeout: 10000ms) |
