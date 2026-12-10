@@ -4,18 +4,18 @@ Checked 20–30 times a day by [`collect.yml`](../.github/workflows/collect.yml)
 (exponential-backoff retries before a site counts as down). **Up** = the server answered with a status below 500
 within 15 s. Probes run from GitHub Actions runners (outside Egypt), so sites that block foreign traffic aren't listed.
 
-_Last check: 2026-12-10T15:37:18Z_
+_Last check: 2026-12-10T16:50:05Z_
 
 |  | Site | Category | Today | 7 days | 30 days | p95 (7d) |
 |---|---|---|---|---|---|---|
 | 🟢 | Central Bank of Egypt | Banks | 100% | 100% | 100% | 769 ms |
-| 🟢 | National Bank of Egypt | Banks | 92.86% | 98.80% | 99.66% | 1404 ms |
+| 🔴 | National Bank of Egypt | Banks | 86.67% | 98.20% | 99.50% | 1404 ms |
 | 🟢 | Banque Misr | Banks | 100% | 100% | 98.82% | 2505 ms |
 | 🟢 | CIB | Banks | 100% | 100% | 99.83% | 3387 ms |
 | 🟢 | Fawry | Payments | 100% | 99.40% | 98.82% | 3833 ms |
 | 🔴 | Digital Egypt | Government | 0.00% | 0.60% | 0.34% | 1314 ms |
 | 🟢 | Egyptian Tax Authority | Government | 100% | 100% | 99.16% | 2637 ms |
-| 🟢 | CAPMAS | Government | 100% | 75.90% | 90.89% | 2867 ms |
+| 🟢 | CAPMAS | Government | 100% | 76.05% | 90.91% | 2867 ms |
 | 🟢 | Vodafone Egypt | Telecom | 100% | 100% | 99.66% | 2914 ms |
 | 🟢 | Orange Egypt | Telecom | 100% | 100% | 100% | 3393 ms |
 | 🟢 | e& Egypt | Telecom | 100% | 100% | 99.83% | 3346 ms |
@@ -30,6 +30,7 @@ _Last check: 2026-12-10T15:37:18Z_
 
 | Site | Started (UTC) | Resolved (UTC) | Cause |
 |---|---|---|---|
+| National Bank of Egypt | 2026-12-10T16:50:05Z | ongoing | Connection reset |
 | National Bank of Egypt | 2026-12-10T09:53:33Z | 2026-12-10T11:15:01Z | Connection reset |
 | National Bank of Egypt | 2026-12-09T19:51:02Z | 2026-12-09T20:25:32Z | Connection reset |
 | Fawry | 2026-12-08T17:11:02Z | 2026-12-08T17:45:47Z | Timeout after 15000ms |
@@ -44,4 +45,3 @@ _Last check: 2026-12-10T15:37:18Z_
 | Egyptian Tax Authority | 2026-11-22T17:09:35Z | 2026-11-22T17:48:57Z | Timeout after 15000ms |
 | Egyptian Tax Authority | 2026-11-22T10:06:37Z | 2026-11-22T10:27:52Z | Connection reset |
 | Banque Misr | 2026-11-22T10:06:37Z | 2026-11-22T10:18:05Z | TLS error: UNABLE_TO_GET_ISSUER_CERT_LOCALLY |
-| Fawry | 2026-11-21T21:50:50Z | 2026-11-21T22:03:26Z | Timeout after 15000ms |

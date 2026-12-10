@@ -1,6 +1,12 @@
 [
   {
     "site": "nbe",
+    "startedAt": "2026-12-10T16:50:05Z",
+    "resolvedAt": null,
+    "cause": "Connection reset"
+  },
+  {
+    "site": "nbe",
     "startedAt": "2026-12-10T09:53:33Z",
     "resolvedAt": "2026-12-10T11:15:01Z",
     "cause": "Connection reset"
