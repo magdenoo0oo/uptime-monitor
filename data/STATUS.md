@@ -4,26 +4,26 @@ Checked 20–30 times a day by [`collect.yml`](../.github/workflows/collect.yml)
 (exponential-backoff retries before a site counts as down). **Up** = the server answered with a status below 500
 within 15 s. Probes run from GitHub Actions runners (outside Egypt), so sites that block foreign traffic aren't listed.
 
-_Last check: 2026-12-10T14:10:20Z_
+_Last check: 2026-12-10T15:37:18Z_
 
 |  | Site | Category | Today | 7 days | 30 days | p95 (7d) |
 |---|---|---|---|---|---|---|
 | 🟢 | Central Bank of Egypt | Banks | 100% | 100% | 100% | 769 ms |
-| 🟢 | National Bank of Egypt | Banks | 92.31% | 98.79% | 99.66% | 1404 ms |
+| 🟢 | National Bank of Egypt | Banks | 92.86% | 98.80% | 99.66% | 1404 ms |
 | 🟢 | Banque Misr | Banks | 100% | 100% | 98.82% | 2505 ms |
-| 🟢 | CIB | Banks | 100% | 100% | 99.83% | 3376 ms |
-| 🟢 | Fawry | Payments | 100% | 99.39% | 98.82% | 3833 ms |
-| 🔴 | Digital Egypt | Government | 0.00% | 0.61% | 0.34% | 1314 ms |
+| 🟢 | CIB | Banks | 100% | 100% | 99.83% | 3387 ms |
+| 🟢 | Fawry | Payments | 100% | 99.40% | 98.82% | 3833 ms |
+| 🔴 | Digital Egypt | Government | 0.00% | 0.60% | 0.34% | 1314 ms |
 | 🟢 | Egyptian Tax Authority | Government | 100% | 100% | 99.16% | 2637 ms |
-| 🟢 | CAPMAS | Government | 100% | 75.76% | 90.88% | 2867 ms |
+| 🟢 | CAPMAS | Government | 100% | 75.90% | 90.89% | 2867 ms |
 | 🟢 | Vodafone Egypt | Telecom | 100% | 100% | 99.66% | 2914 ms |
 | 🟢 | Orange Egypt | Telecom | 100% | 100% | 100% | 3393 ms |
 | 🟢 | e& Egypt | Telecom | 100% | 100% | 99.83% | 3346 ms |
 | 🟢 | WE (Telecom Egypt) | Telecom | 100% | 100% | 100% | 5798 ms |
 | 🟢 | EgyptAir | Travel | 100% | 100% | 100% | 3451 ms |
-| 🟢 | Al-Ahram | News | 100% | 100% | 100% | 2991 ms |
+| 🟢 | Al-Ahram | News | 100% | 100% | 100% | 3139 ms |
 | 🟢 | Youm7 | News | 100% | 100% | 100% | 3694 ms |
-| 🟢 | Masrawy | News | 100% | 100% | 99.83% | 3294 ms |
+| 🟢 | Masrawy | News | 100% | 100% | 99.83% | 3556 ms |
 | 🟢 | Cairo University | Education | 100% | 100% | 100% | 4671 ms |
 
 ## Recent incidents
