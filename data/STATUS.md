@@ -4,18 +4,18 @@ Checked 20–30 times a day by [`collect.yml`](../.github/workflows/collect.yml)
 (exponential-backoff retries before a site counts as down). **Up** = the server answered with a status below 500
 within 15 s. Probes run from GitHub Actions runners (outside Egypt), so sites that block foreign traffic aren't listed.
 
-_Last check: 2026-12-11T19:17:10Z_
+_Last check: 2026-12-11T20:09:03Z_
 
 |  | Site | Category | Today | 7 days | 30 days | p95 (7d) |
 |---|---|---|---|---|---|---|
 | 🟢 | Central Bank of Egypt | Banks | 100% | 100% | 100% | 778 ms |
-| 🟢 | National Bank of Egypt | Banks | 95.83% | 97.65% | 99.36% | 1334 ms |
+| 🟢 | National Bank of Egypt | Banks | 96.00% | 97.66% | 99.36% | 1334 ms |
 | 🟢 | Banque Misr | Banks | 100% | 100% | 98.88% | 2544 ms |
 | 🟢 | CIB | Banks | 100% | 100% | 99.84% | 3376 ms |
-| 🟢 | Fawry | Payments | 100% | 99.41% | 98.88% | 3943 ms |
-| 🟢 | Digital Egypt | Government | 4.17% | 1.18% | 0.48% | 1455 ms |
+| 🟢 | Fawry | Payments | 100% | 99.42% | 98.88% | 3943 ms |
+| 🔴 | Digital Egypt | Government | 4.00% | 1.17% | 0.48% | 1455 ms |
 | 🟢 | Egyptian Tax Authority | Government | 100% | 100% | 99.20% | 2637 ms |
-| 🟢 | CAPMAS | Government | 100% | 91.77% | 91.33% | 2867 ms |
+| 🟢 | CAPMAS | Government | 100% | 91.81% | 91.35% | 2867 ms |
 | 🟢 | Vodafone Egypt | Telecom | 100% | 100% | 99.68% | 3019 ms |
 | 🟢 | Orange Egypt | Telecom | 100% | 100% | 100% | 3348 ms |
 | 🟢 | e& Egypt | Telecom | 100% | 100% | 99.84% | 3346 ms |
@@ -30,6 +30,7 @@ _Last check: 2026-12-11T19:17:10Z_
 
 | Site | Started (UTC) | Resolved (UTC) | Cause |
 |---|---|---|---|
+| Digital Egypt | 2026-12-11T20:09:03Z | ongoing | Connect Timeout Error (attempted address: digital.gov.eg:443, timeout: 10000ms) |
 | National Bank of Egypt | 2026-12-11T07:06:14Z | 2026-12-11T07:58:00Z | Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms) |
 | National Bank of Egypt | 2026-12-10T16:50:05Z | 2026-12-10T17:58:53Z | Connection reset |
 | National Bank of Egypt | 2026-12-10T09:53:33Z | 2026-12-10T11:15:01Z | Connection reset |
@@ -44,4 +45,3 @@ _Last check: 2026-12-11T19:17:10Z_
 | Vodafone Egypt | 2026-11-23T13:04:30Z | 2026-11-23T22:45:45Z | Connect Timeout Error (attempted address: web.vodafone.com.eg:443, timeout: 10000ms) |
 | Fawry | 2026-11-23T12:52:18Z | 2026-11-23T22:45:45Z | Timeout after 15000ms |
 | Egyptian Tax Authority | 2026-11-22T17:09:35Z | 2026-11-22T17:48:57Z | Timeout after 15000ms |
-| Egyptian Tax Authority | 2026-11-22T10:06:37Z | 2026-11-22T10:27:52Z | Connection reset |
