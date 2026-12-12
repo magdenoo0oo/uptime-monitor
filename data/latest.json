@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12T18:04:42Z",
+  "checkedAt": "2026-12-12T19:17:09Z",
   "sites": [
     {
       "id": "cbe",
@@ -9,7 +9,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 438,
+      "responseTimeMs": 556,
       "error": null,
       "attempts": 1
     },
@@ -21,7 +21,7 @@
       "status": "up",
       "since": "2026-12-11T07:58:00Z",
       "statusCode": 302,
-      "responseTimeMs": 659,
+      "responseTimeMs": 1201,
       "error": null,
       "attempts": 1
     },
@@ -33,7 +33,7 @@
       "status": "up",
       "since": "2026-12-02T12:59:11Z",
       "statusCode": 200,
-      "responseTimeMs": 1374,
+      "responseTimeMs": 1873,
       "error": null,
       "attempts": 1
     },
@@ -45,7 +45,7 @@
       "status": "up",
       "since": "2026-11-19T18:23:55Z",
       "statusCode": 200,
-      "responseTimeMs": 2690,
+      "responseTimeMs": 3089,
       "error": null,
       "attempts": 1
     },
@@ -57,7 +57,7 @@
       "status": "up",
       "since": "2026-12-12T12:45:00Z",
       "statusCode": 301,
-      "responseTimeMs": 2880,
+      "responseTimeMs": 2299,
       "error": null,
       "attempts": 1
     },
@@ -66,12 +66,12 @@
       "name": "Digital Egypt",
       "category": "Government",
       "url": "https://digital.gov.eg/",
-      "status": "up",
-      "since": "2026-12-12T18:04:42Z",
-      "statusCode": 200,
-      "responseTimeMs": 1169,
-      "error": null,
-      "attempts": 1
+      "status": "down",
+      "since": "2026-12-12T19:17:09Z",
+      "statusCode": null,
+      "responseTimeMs": null,
+      "error": "Connect Timeout Error (attempted address: digital.gov.eg:443, timeout: 10000ms)",
+      "attempts": 3
     },
     {
       "id": "eta",
@@ -81,7 +81,7 @@
       "status": "up",
       "since": "2026-11-22T17:48:57Z",
       "statusCode": 301,
-      "responseTimeMs": 1439,
+      "responseTimeMs": 1968,
       "error": null,
       "attempts": 1
     },
@@ -93,7 +93,7 @@
       "status": "up",
       "since": "2026-12-05T13:49:48Z",
       "statusCode": 200,
-      "responseTimeMs": 2187,
+      "responseTimeMs": 2279,
       "error": null,
       "attempts": 1
     },
@@ -105,7 +105,7 @@
       "status": "up",
       "since": "2026-11-25T21:08:40Z",
       "statusCode": 302,
-      "responseTimeMs": 1671,
+      "responseTimeMs": 2228,
       "error": null,
       "attempts": 1
     },
@@ -117,7 +117,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 301,
-      "responseTimeMs": 2175,
+      "responseTimeMs": 2601,
       "error": null,
       "attempts": 1
     },
@@ -129,7 +129,7 @@
       "status": "up",
       "since": "2026-11-18T18:52:45Z",
       "statusCode": 301,
-      "responseTimeMs": 2268,
+      "responseTimeMs": 2687,
       "error": null,
       "attempts": 1
     },
@@ -141,7 +141,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 2534,
+      "responseTimeMs": 5344,
       "error": null,
       "attempts": 1
     },
@@ -153,7 +153,7 @@
       "status": "up",
       "since": "2026-12-12T12:45:00Z",
       "statusCode": 302,
-      "responseTimeMs": 2423,
+      "responseTimeMs": 2681,
       "error": null,
       "attempts": 1
     },
@@ -165,7 +165,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 403,
-      "responseTimeMs": 1893,
+      "responseTimeMs": 2345,
       "error": null,
       "attempts": 1
     },
@@ -177,7 +177,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 2213,
+      "responseTimeMs": 2575,
       "error": null,
       "attempts": 1
     },
@@ -189,7 +189,7 @@
       "status": "up",
       "since": "2026-11-18T18:42:01Z",
       "statusCode": 200,
-      "responseTimeMs": 2180,
+      "responseTimeMs": 2491,
       "error": null,
       "attempts": 1
     },
@@ -201,7 +201,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 2789,
+      "responseTimeMs": 3241,
       "error": null,
       "attempts": 1
     }
