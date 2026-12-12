@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12T19:17:09Z",
+  "checkedAt": "2026-12-12T20:31:21Z",
   "sites": [
     {
       "id": "cbe",
@@ -9,7 +9,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 556,
+      "responseTimeMs": 557,
       "error": null,
       "attempts": 1
     },
@@ -21,9 +21,9 @@
       "status": "up",
       "since": "2026-12-11T07:58:00Z",
       "statusCode": 302,
-      "responseTimeMs": 1201,
+      "responseTimeMs": 1150,
       "error": null,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "id": "banque-misr",
@@ -33,7 +33,7 @@
       "status": "up",
       "since": "2026-12-02T12:59:11Z",
       "statusCode": 200,
-      "responseTimeMs": 1873,
+      "responseTimeMs": 2046,
       "error": null,
       "attempts": 1
     },
@@ -45,7 +45,7 @@
       "status": "up",
       "since": "2026-11-19T18:23:55Z",
       "statusCode": 200,
-      "responseTimeMs": 3089,
+      "responseTimeMs": 3590,
       "error": null,
       "attempts": 1
     },
@@ -57,7 +57,7 @@
       "status": "up",
       "since": "2026-12-12T12:45:00Z",
       "statusCode": 301,
-      "responseTimeMs": 2299,
+      "responseTimeMs": 2433,
       "error": null,
       "attempts": 1
     },
@@ -71,7 +71,7 @@
       "statusCode": null,
       "responseTimeMs": null,
       "error": "Connect Timeout Error (attempted address: digital.gov.eg:443, timeout: 10000ms)",
-      "attempts": 3
+      "attempts": 1
     },
     {
       "id": "eta",
@@ -81,7 +81,7 @@
       "status": "up",
       "since": "2026-11-22T17:48:57Z",
       "statusCode": 301,
-      "responseTimeMs": 1968,
+      "responseTimeMs": 1882,
       "error": null,
       "attempts": 1
     },
@@ -93,7 +93,7 @@
       "status": "up",
       "since": "2026-12-05T13:49:48Z",
       "statusCode": 200,
-      "responseTimeMs": 2279,
+      "responseTimeMs": 2461,
       "error": null,
       "attempts": 1
     },
@@ -105,7 +105,7 @@
       "status": "up",
       "since": "2026-11-25T21:08:40Z",
       "statusCode": 302,
-      "responseTimeMs": 2228,
+      "responseTimeMs": 2399,
       "error": null,
       "attempts": 1
     },
@@ -117,7 +117,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 301,
-      "responseTimeMs": 2601,
+      "responseTimeMs": 2728,
       "error": null,
       "attempts": 1
     },
@@ -129,7 +129,7 @@
       "status": "up",
       "since": "2026-11-18T18:52:45Z",
       "statusCode": 301,
-      "responseTimeMs": 2687,
+      "responseTimeMs": 2642,
       "error": null,
       "attempts": 1
     },
@@ -141,7 +141,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 5344,
+      "responseTimeMs": 2858,
       "error": null,
       "attempts": 1
     },
@@ -153,7 +153,7 @@
       "status": "up",
       "since": "2026-12-12T12:45:00Z",
       "statusCode": 302,
-      "responseTimeMs": 2681,
+      "responseTimeMs": 2254,
       "error": null,
       "attempts": 1
     },
@@ -165,7 +165,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 403,
-      "responseTimeMs": 2345,
+      "responseTimeMs": 1983,
       "error": null,
       "attempts": 1
     },
@@ -177,7 +177,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 2575,
+      "responseTimeMs": 2228,
       "error": null,
       "attempts": 1
     },
@@ -189,7 +189,7 @@
       "status": "up",
       "since": "2026-11-18T18:42:01Z",
       "statusCode": 200,
-      "responseTimeMs": 2491,
+      "responseTimeMs": 2357,
       "error": null,
       "attempts": 1
     },
@@ -201,7 +201,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 3241,
+      "responseTimeMs": 3016,
       "error": null,
       "attempts": 1
     }
