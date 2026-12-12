@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12T10:21:05Z",
+  "checkedAt": "2026-12-12T11:32:57Z",
   "sites": [
     {
       "id": "cbe",
@@ -9,7 +9,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 305,
+      "responseTimeMs": 537,
       "error": null,
       "attempts": 1
     },
@@ -21,9 +21,9 @@
       "status": "up",
       "since": "2026-12-11T07:58:00Z",
       "statusCode": 302,
-      "responseTimeMs": 811,
+      "responseTimeMs": 884,
       "error": null,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "id": "banque-misr",
@@ -33,7 +33,7 @@
       "status": "up",
       "since": "2026-12-02T12:59:11Z",
       "statusCode": 200,
-      "responseTimeMs": 2090,
+      "responseTimeMs": 1875,
       "error": null,
       "attempts": 1
     },
@@ -45,7 +45,7 @@
       "status": "up",
       "since": "2026-11-19T18:23:55Z",
       "statusCode": 200,
-      "responseTimeMs": 293,
+      "responseTimeMs": 3218,
       "error": null,
       "attempts": 1
     },
@@ -54,12 +54,12 @@
       "name": "Fawry",
       "category": "Payments",
       "url": "https://fawry.com/",
-      "status": "up",
-      "since": "2026-12-08T17:45:47Z",
-      "statusCode": 301,
-      "responseTimeMs": 2280,
-      "error": null,
-      "attempts": 1
+      "status": "down",
+      "since": "2026-12-12T11:32:57Z",
+      "statusCode": null,
+      "responseTimeMs": null,
+      "error": "Timeout after 15000ms",
+      "attempts": 3
     },
     {
       "id": "digital-egypt",
@@ -81,7 +81,7 @@
       "status": "up",
       "since": "2026-11-22T17:48:57Z",
       "statusCode": 301,
-      "responseTimeMs": 1938,
+      "responseTimeMs": 1665,
       "error": null,
       "attempts": 1
     },
@@ -93,7 +93,7 @@
       "status": "up",
       "since": "2026-12-05T13:49:48Z",
       "statusCode": 200,
-      "responseTimeMs": 2015,
+      "responseTimeMs": 2315,
       "error": null,
       "attempts": 1
     },
@@ -105,7 +105,7 @@
       "status": "up",
       "since": "2026-11-25T21:08:40Z",
       "statusCode": 302,
-      "responseTimeMs": 1933,
+      "responseTimeMs": 2137,
       "error": null,
       "attempts": 1
     },
@@ -117,7 +117,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 301,
-      "responseTimeMs": 1951,
+      "responseTimeMs": 2209,
       "error": null,
       "attempts": 1
     },
@@ -129,7 +129,7 @@
       "status": "up",
       "since": "2026-11-18T18:52:45Z",
       "statusCode": 301,
-      "responseTimeMs": 2323,
+      "responseTimeMs": 2540,
       "error": null,
       "attempts": 1
     },
@@ -141,7 +141,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 2489,
+      "responseTimeMs": 4730,
       "error": null,
       "attempts": 1
     },
@@ -150,12 +150,12 @@
       "name": "EgyptAir",
       "category": "Travel",
       "url": "https://www.egyptair.com/",
-      "status": "up",
-      "since": "2026-11-15T22:03:34Z",
-      "statusCode": 302,
-      "responseTimeMs": 2088,
-      "error": null,
-      "attempts": 1
+      "status": "down",
+      "since": "2026-12-12T11:32:57Z",
+      "statusCode": 530,
+      "responseTimeMs": 37,
+      "error": "Unexpected status 530",
+      "attempts": 3
     },
     {
       "id": "ahram",
@@ -165,7 +165,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 403,
-      "responseTimeMs": 1567,
+      "responseTimeMs": 2214,
       "error": null,
       "attempts": 1
     },
@@ -177,7 +177,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 1768,
+      "responseTimeMs": 2412,
       "error": null,
       "attempts": 1
     },
@@ -189,7 +189,7 @@
       "status": "up",
       "since": "2026-11-18T18:42:01Z",
       "statusCode": 200,
-      "responseTimeMs": 2178,
+      "responseTimeMs": 2420,
       "error": null,
       "attempts": 1
     },
@@ -201,7 +201,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 2540,
+      "responseTimeMs": 3228,
       "error": null,
       "attempts": 1
     }
