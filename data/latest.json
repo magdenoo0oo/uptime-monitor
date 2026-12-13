@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T11:46:51Z",
+  "checkedAt": "2026-12-13T12:23:11Z",
   "sites": [
     {
       "id": "cbe",
@@ -8,8 +8,8 @@
       "url": "https://www.cbe.org.eg/",
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
-      "statusCode": 403,
-      "responseTimeMs": 162,
+      "statusCode": 200,
+      "responseTimeMs": 512,
       "error": null,
       "attempts": 1
     },
@@ -18,12 +18,12 @@
       "name": "National Bank of Egypt",
       "category": "Banks",
       "url": "https://www.nbe.com.eg/",
-      "status": "down",
-      "since": "2026-12-13T11:46:51Z",
-      "statusCode": null,
-      "responseTimeMs": null,
-      "error": "Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms)",
-      "attempts": 3
+      "status": "up",
+      "since": "2026-12-13T12:23:11Z",
+      "statusCode": 302,
+      "responseTimeMs": 1150,
+      "error": null,
+      "attempts": 1
     },
     {
       "id": "banque-misr",
@@ -33,7 +33,7 @@
       "status": "up",
       "since": "2026-12-02T12:59:11Z",
       "statusCode": 200,
-      "responseTimeMs": 1134,
+      "responseTimeMs": 2034,
       "error": null,
       "attempts": 1
     },
@@ -45,7 +45,7 @@
       "status": "up",
       "since": "2026-11-19T18:23:55Z",
       "statusCode": 200,
-      "responseTimeMs": 302,
+      "responseTimeMs": 2457,
       "error": null,
       "attempts": 1
     },
@@ -54,12 +54,12 @@
       "name": "Fawry",
       "category": "Payments",
       "url": "https://fawry.com/",
-      "status": "down",
-      "since": "2026-12-13T11:46:51Z",
-      "statusCode": null,
-      "responseTimeMs": null,
-      "error": "Connect Timeout Error (attempted address: fawry.com:443, timeout: 10000ms)",
-      "attempts": 3
+      "status": "up",
+      "since": "2026-12-13T12:23:11Z",
+      "statusCode": 301,
+      "responseTimeMs": 6874,
+      "error": null,
+      "attempts": 1
     },
     {
       "id": "digital-egypt",
@@ -81,7 +81,7 @@
       "status": "up",
       "since": "2026-12-13T09:01:33Z",
       "statusCode": 301,
-      "responseTimeMs": 1441,
+      "responseTimeMs": 1932,
       "error": null,
       "attempts": 1
     },
@@ -93,7 +93,7 @@
       "status": "up",
       "since": "2026-12-05T13:49:48Z",
       "statusCode": 200,
-      "responseTimeMs": 1646,
+      "responseTimeMs": 2517,
       "error": null,
       "attempts": 1
     },
@@ -105,7 +105,7 @@
       "status": "up",
       "since": "2026-11-25T21:08:40Z",
       "statusCode": 302,
-      "responseTimeMs": 1753,
+      "responseTimeMs": 2623,
       "error": null,
       "attempts": 1
     },
@@ -117,7 +117,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 301,
-      "responseTimeMs": 1871,
+      "responseTimeMs": 2571,
       "error": null,
       "attempts": 1
     },
@@ -129,7 +129,7 @@
       "status": "up",
       "since": "2026-11-18T18:52:45Z",
       "statusCode": 301,
-      "responseTimeMs": 2038,
+      "responseTimeMs": 2957,
       "error": null,
       "attempts": 1
     },
@@ -141,7 +141,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 2913,
+      "responseTimeMs": 5735,
       "error": null,
       "attempts": 1
     },
@@ -153,7 +153,7 @@
       "status": "up",
       "since": "2026-12-12T12:45:00Z",
       "statusCode": 302,
-      "responseTimeMs": 2207,
+      "responseTimeMs": 2888,
       "error": null,
       "attempts": 1
     },
@@ -165,7 +165,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 403,
-      "responseTimeMs": 2096,
+      "responseTimeMs": 2616,
       "error": null,
       "attempts": 1
     },
@@ -177,7 +177,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 2290,
+      "responseTimeMs": 2789,
       "error": null,
       "attempts": 1
     },
@@ -188,8 +188,8 @@
       "url": "https://www.masrawy.com/",
       "status": "up",
       "since": "2026-11-18T18:42:01Z",
-      "statusCode": 403,
-      "responseTimeMs": 2118,
+      "statusCode": 200,
+      "responseTimeMs": 2866,
       "error": null,
       "attempts": 1
     },
@@ -201,7 +201,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 4575,
+      "responseTimeMs": 6010,
       "error": null,
       "attempts": 1
     }
