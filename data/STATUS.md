@@ -4,27 +4,27 @@ Checked 20–30 times a day by [`collect.yml`](../.github/workflows/collect.yml)
 (exponential-backoff retries before a site counts as down). **Up** = the server answered with a status below 500
 within 15 s. Probes run from GitHub Actions runners (outside Egypt), so sites that block foreign traffic aren't listed.
 
-_Last check: 2026-12-12T22:38:36Z_
+_Last check: 2026-12-13T00:45:27Z_
 
 |  | Site | Category | Today | 7 days | 30 days | p95 (7d) |
 |---|---|---|---|---|---|---|
-| 🟢 | Central Bank of Egypt | Banks | 100% | 100% | 100% | 778 ms |
-| 🟢 | National Bank of Egypt | Banks | 100% | 97.66% | 99.38% | 1284 ms |
+| 🟢 | Central Bank of Egypt | Banks | 100% | 100% | 100% | 813 ms |
+| 🟢 | National Bank of Egypt | Banks | 100% | 97.24% | 99.38% | 1203 ms |
 | 🟢 | Banque Misr | Banks | 100% | 100% | 98.92% | 2474 ms |
-| 🟢 | CIB | Banks | 100% | 100% | 99.85% | 3438 ms |
-| 🟢 | Fawry | Payments | 95.24% | 98.83% | 98.77% | 3693 ms |
-| 🔴 | Digital Egypt | Government | 4.76% | 1.17% | 0.62% | 1455 ms |
+| 🟢 | CIB | Banks | 100% | 100% | 99.85% | 3577 ms |
+| 🟢 | Fawry | Payments | 100% | 98.62% | 98.77% | 3693 ms |
+| 🔴 | Digital Egypt | Government | 0.00% | 1.38% | 0.62% | 1455 ms |
 | 🟢 | Egyptian Tax Authority | Government | 100% | 100% | 99.23% | 2637 ms |
-| 🟢 | CAPMAS | Government | 100% | 100% | 91.67% | 2867 ms |
-| 🟢 | Vodafone Egypt | Telecom | 100% | 100% | 99.69% | 3047 ms |
-| 🟢 | Orange Egypt | Telecom | 100% | 100% | 100% | 3365 ms |
-| 🟢 | e& Egypt | Telecom | 100% | 100% | 99.85% | 3392 ms |
+| 🟢 | CAPMAS | Government | 100% | 100% | 91.68% | 2996 ms |
+| 🟢 | Vodafone Egypt | Telecom | 100% | 100% | 99.69% | 3020 ms |
+| 🟢 | Orange Egypt | Telecom | 100% | 100% | 100% | 3393 ms |
+| 🟢 | e& Egypt | Telecom | 100% | 100% | 99.85% | 3346 ms |
 | 🟢 | WE (Telecom Egypt) | Telecom | 100% | 100% | 100% | 5782 ms |
-| 🟢 | EgyptAir | Travel | 95.24% | 99.42% | 99.85% | 3451 ms |
+| 🟢 | EgyptAir | Travel | 100% | 99.31% | 99.85% | 3448 ms |
 | 🟢 | Al-Ahram | News | 100% | 100% | 100% | 3292 ms |
-| 🟢 | Youm7 | News | 100% | 100% | 100% | 3695 ms |
-| 🟢 | Masrawy | News | 100% | 100% | 99.85% | 3564 ms |
-| 🟢 | Cairo University | Education | 100% | 100% | 100% | 4654 ms |
+| 🟢 | Youm7 | News | 100% | 100% | 100% | 3698 ms |
+| 🟢 | Masrawy | News | 100% | 100% | 99.85% | 3584 ms |
+| 🟢 | Cairo University | Education | 100% | 100% | 100% | 4510 ms |
 
 ## Recent incidents
 
