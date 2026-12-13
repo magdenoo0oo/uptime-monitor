@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T07:45:07Z",
+  "checkedAt": "2026-12-13T08:23:45Z",
   "sites": [
     {
       "id": "cbe",
@@ -9,7 +9,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 2463,
+      "responseTimeMs": 821,
       "error": null,
       "attempts": 1
     },
@@ -18,12 +18,12 @@
       "name": "National Bank of Egypt",
       "category": "Banks",
       "url": "https://www.nbe.com.eg/",
-      "status": "up",
-      "since": "2026-12-11T07:58:00Z",
-      "statusCode": 302,
-      "responseTimeMs": 3222,
-      "error": null,
-      "attempts": 1
+      "status": "down",
+      "since": "2026-12-13T08:23:45Z",
+      "statusCode": null,
+      "responseTimeMs": null,
+      "error": "Connection reset",
+      "attempts": 3
     },
     {
       "id": "banque-misr",
@@ -33,7 +33,7 @@
       "status": "up",
       "since": "2026-12-02T12:59:11Z",
       "statusCode": 200,
-      "responseTimeMs": 4030,
+      "responseTimeMs": 2176,
       "error": null,
       "attempts": 1
     },
@@ -45,7 +45,7 @@
       "status": "up",
       "since": "2026-11-19T18:23:55Z",
       "statusCode": 200,
-      "responseTimeMs": 4817,
+      "responseTimeMs": 2638,
       "error": null,
       "attempts": 1
     },
@@ -57,7 +57,7 @@
       "status": "up",
       "since": "2026-12-12T12:45:00Z",
       "statusCode": 301,
-      "responseTimeMs": 4454,
+      "responseTimeMs": 2905,
       "error": null,
       "attempts": 1
     },
@@ -78,12 +78,12 @@
       "name": "Egyptian Tax Authority",
       "category": "Government",
       "url": "https://www.eta.gov.eg/",
-      "status": "up",
-      "since": "2026-11-22T17:48:57Z",
-      "statusCode": 301,
-      "responseTimeMs": 5875,
-      "error": null,
-      "attempts": 1
+      "status": "down",
+      "since": "2026-12-13T08:23:45Z",
+      "statusCode": null,
+      "responseTimeMs": null,
+      "error": "Connection reset",
+      "attempts": 3
     },
     {
       "id": "capmas",
@@ -93,9 +93,9 @@
       "status": "up",
       "since": "2026-12-05T13:49:48Z",
       "statusCode": 200,
-      "responseTimeMs": 8142,
+      "responseTimeMs": 2786,
       "error": null,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "id": "vodafone",
@@ -105,7 +105,7 @@
       "status": "up",
       "since": "2026-11-25T21:08:40Z",
       "statusCode": 302,
-      "responseTimeMs": 10439,
+      "responseTimeMs": 2511,
       "error": null,
       "attempts": 1
     },
@@ -117,9 +117,9 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 301,
-      "responseTimeMs": 8067,
+      "responseTimeMs": 2617,
       "error": null,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "id": "etisalat",
@@ -129,9 +129,9 @@
       "status": "up",
       "since": "2026-11-18T18:52:45Z",
       "statusCode": 301,
-      "responseTimeMs": 6433,
+      "responseTimeMs": 3003,
       "error": null,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "id": "we",
@@ -141,9 +141,9 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 3832,
+      "responseTimeMs": 3234,
       "error": null,
-      "attempts": 3
+      "attempts": 1
     },
     {
       "id": "egyptair",
@@ -153,9 +153,9 @@
       "status": "up",
       "since": "2026-12-12T12:45:00Z",
       "statusCode": 302,
-      "responseTimeMs": 5993,
+      "responseTimeMs": 2700,
       "error": null,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "id": "ahram",
@@ -165,9 +165,9 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 403,
-      "responseTimeMs": 5497,
+      "responseTimeMs": 2519,
       "error": null,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "id": "youm7",
@@ -177,9 +177,9 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 5452,
+      "responseTimeMs": 2750,
       "error": null,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "id": "masrawy",
@@ -189,9 +189,9 @@
       "status": "up",
       "since": "2026-11-18T18:42:01Z",
       "statusCode": 200,
-      "responseTimeMs": 7654,
+      "responseTimeMs": 2688,
       "error": null,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "id": "cairo-university",
@@ -201,9 +201,9 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 8541,
+      "responseTimeMs": 3869,
       "error": null,
-      "attempts": 2
+      "attempts": 1
     }
   ]
 }
