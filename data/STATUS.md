@@ -4,23 +4,23 @@ Checked 20–30 times a day by [`collect.yml`](../.github/workflows/collect.yml)
 (exponential-backoff retries before a site counts as down). **Up** = the server answered with a status below 500
 within 15 s. Probes run from GitHub Actions runners (outside Egypt), so sites that block foreign traffic aren't listed.
 
-_Last check: 2026-12-13T10:48:15Z_
+_Last check: 2026-12-13T11:46:51Z_
 
 |  | Site | Category | Today | 7 days | 30 days | p95 (7d) |
 |---|---|---|---|---|---|---|
 | 🟢 | Central Bank of Egypt | Banks | 100% | 100% | 100% | 824 ms |
-| 🟢 | National Bank of Egypt | Banks | 76.92% | 95.54% | 98.94% | 1215 ms |
+| 🔴 | National Bank of Egypt | Banks | 71.43% | 94.94% | 98.79% | 1215 ms |
 | 🟢 | Banque Misr | Banks | 100% | 100% | 98.94% | 2505 ms |
 | 🟢 | CIB | Banks | 100% | 100% | 99.85% | 3590 ms |
-| 🟢 | Fawry | Payments | 100% | 98.73% | 98.79% | 3762 ms |
+| 🔴 | Fawry | Payments | 92.86% | 98.10% | 98.64% | 3762 ms |
 | 🔴 | Digital Egypt | Government | 0.00% | 1.27% | 0.60% | 1455 ms |
-| 🟢 | Egyptian Tax Authority | Government | 92.31% | 99.36% | 99.09% | 2772 ms |
-| 🟢 | CAPMAS | Government | 100% | 100% | 91.83% | 3132 ms |
+| 🟢 | Egyptian Tax Authority | Government | 92.86% | 99.37% | 99.09% | 2772 ms |
+| 🟢 | CAPMAS | Government | 100% | 100% | 91.84% | 3132 ms |
 | 🟢 | Vodafone Egypt | Telecom | 100% | 100% | 99.70% | 3047 ms |
 | 🟢 | Orange Egypt | Telecom | 100% | 100% | 100% | 3451 ms |
 | 🟢 | e& Egypt | Telecom | 100% | 100% | 99.85% | 3392 ms |
 | 🟢 | WE (Telecom Egypt) | Telecom | 100% | 100% | 100% | 5798 ms |
-| 🟢 | EgyptAir | Travel | 100% | 99.36% | 99.85% | 3451 ms |
+| 🟢 | EgyptAir | Travel | 100% | 99.37% | 99.85% | 3451 ms |
 | 🟢 | Al-Ahram | News | 100% | 100% | 100% | 3442 ms |
 | 🟢 | Youm7 | News | 100% | 100% | 100% | 3815 ms |
 | 🟢 | Masrawy | News | 100% | 100% | 99.85% | 3634 ms |
@@ -30,6 +30,8 @@ _Last check: 2026-12-13T10:48:15Z_
 
 | Site | Started (UTC) | Resolved (UTC) | Cause |
 |---|---|---|---|
+| Fawry | 2026-12-13T11:46:51Z | ongoing | Connect Timeout Error (attempted address: fawry.com:443, timeout: 10000ms) |
+| National Bank of Egypt | 2026-12-13T11:46:51Z | ongoing | Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms) |
 | Egyptian Tax Authority | 2026-12-13T08:23:45Z | 2026-12-13T09:01:33Z | Connection reset |
 | National Bank of Egypt | 2026-12-13T08:23:45Z | 2026-12-13T10:48:15Z | Connection reset |
 | Digital Egypt | 2026-12-12T19:17:09Z | ongoing | Connect Timeout Error (attempted address: digital.gov.eg:443, timeout: 10000ms) |
@@ -43,5 +45,3 @@ _Last check: 2026-12-13T10:48:15Z_
 | Fawry | 2026-12-08T17:11:02Z | 2026-12-08T17:45:47Z | Timeout after 15000ms |
 | Digital Egypt | 2026-12-05T12:06:28Z | 2026-12-11T19:17:10Z | Connect Timeout Error (attempted address: digital.gov.eg:443, timeout: 10000ms) |
 | CAPMAS | 2026-12-03T12:16:38Z | 2026-12-05T13:49:48Z | Connect Timeout Error (attempted address: www.capmas.gov.eg:443, timeout: 10000ms) |
-| Fawry | 2026-12-02T14:06:49Z | 2026-12-02T15:02:43Z | Connect Timeout Error (attempted address: fawry.com:443, timeout: 10000ms) |
-| Banque Misr | 2026-12-02T10:55:13Z | 2026-12-02T12:59:11Z | Connect Timeout Error (attempted address: www.banquemisr.com:443, timeout: 10000ms) |

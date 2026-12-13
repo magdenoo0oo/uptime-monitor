@@ -1,5 +1,17 @@
 [
   {
+    "site": "fawry",
+    "startedAt": "2026-12-13T11:46:51Z",
+    "resolvedAt": null,
+    "cause": "Connect Timeout Error (attempted address: fawry.com:443, timeout: 10000ms)"
+  },
+  {
+    "site": "nbe",
+    "startedAt": "2026-12-13T11:46:51Z",
+    "resolvedAt": null,
+    "cause": "Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms)"
+  },
+  {
     "site": "eta",
     "startedAt": "2026-12-13T08:23:45Z",
     "resolvedAt": "2026-12-13T09:01:33Z",
