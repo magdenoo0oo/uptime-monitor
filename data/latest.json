@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T06:29:35Z",
+  "checkedAt": "2026-12-13T07:45:07Z",
   "sites": [
     {
       "id": "cbe",
@@ -9,7 +9,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 402,
+      "responseTimeMs": 2463,
       "error": null,
       "attempts": 1
     },
@@ -21,7 +21,7 @@
       "status": "up",
       "since": "2026-12-11T07:58:00Z",
       "statusCode": 302,
-      "responseTimeMs": 655,
+      "responseTimeMs": 3222,
       "error": null,
       "attempts": 1
     },
@@ -33,7 +33,7 @@
       "status": "up",
       "since": "2026-12-02T12:59:11Z",
       "statusCode": 200,
-      "responseTimeMs": 1581,
+      "responseTimeMs": 4030,
       "error": null,
       "attempts": 1
     },
@@ -45,7 +45,7 @@
       "status": "up",
       "since": "2026-11-19T18:23:55Z",
       "statusCode": 200,
-      "responseTimeMs": 2134,
+      "responseTimeMs": 4817,
       "error": null,
       "attempts": 1
     },
@@ -57,7 +57,7 @@
       "status": "up",
       "since": "2026-12-12T12:45:00Z",
       "statusCode": 301,
-      "responseTimeMs": 1891,
+      "responseTimeMs": 4454,
       "error": null,
       "attempts": 1
     },
@@ -81,7 +81,7 @@
       "status": "up",
       "since": "2026-11-22T17:48:57Z",
       "statusCode": 301,
-      "responseTimeMs": 1485,
+      "responseTimeMs": 5875,
       "error": null,
       "attempts": 1
     },
@@ -93,9 +93,9 @@
       "status": "up",
       "since": "2026-12-05T13:49:48Z",
       "statusCode": 200,
-      "responseTimeMs": 1894,
+      "responseTimeMs": 8142,
       "error": null,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "id": "vodafone",
@@ -105,7 +105,7 @@
       "status": "up",
       "since": "2026-11-25T21:08:40Z",
       "statusCode": 302,
-      "responseTimeMs": 1927,
+      "responseTimeMs": 10439,
       "error": null,
       "attempts": 1
     },
@@ -117,9 +117,9 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 301,
-      "responseTimeMs": 1978,
+      "responseTimeMs": 8067,
       "error": null,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "id": "etisalat",
@@ -129,9 +129,9 @@
       "status": "up",
       "since": "2026-11-18T18:52:45Z",
       "statusCode": 301,
-      "responseTimeMs": 2310,
+      "responseTimeMs": 6433,
       "error": null,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "id": "we",
@@ -141,9 +141,9 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 2294,
+      "responseTimeMs": 3832,
       "error": null,
-      "attempts": 1
+      "attempts": 3
     },
     {
       "id": "egyptair",
@@ -153,9 +153,9 @@
       "status": "up",
       "since": "2026-12-12T12:45:00Z",
       "statusCode": 302,
-      "responseTimeMs": 1839,
+      "responseTimeMs": 5993,
       "error": null,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "id": "ahram",
@@ -165,9 +165,9 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 403,
-      "responseTimeMs": 2178,
+      "responseTimeMs": 5497,
       "error": null,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "id": "youm7",
@@ -177,9 +177,9 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 1915,
+      "responseTimeMs": 5452,
       "error": null,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "id": "masrawy",
@@ -189,9 +189,9 @@
       "status": "up",
       "since": "2026-11-18T18:42:01Z",
       "statusCode": 200,
-      "responseTimeMs": 1833,
+      "responseTimeMs": 7654,
       "error": null,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "id": "cairo-university",
@@ -201,9 +201,9 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 2619,
+      "responseTimeMs": 8541,
       "error": null,
-      "attempts": 1
+      "attempts": 2
     }
   ]
 }
