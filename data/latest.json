@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T08:23:45Z",
+  "checkedAt": "2026-12-13T09:01:33Z",
   "sites": [
     {
       "id": "cbe",
@@ -8,8 +8,8 @@
       "url": "https://www.cbe.org.eg/",
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
-      "statusCode": 200,
-      "responseTimeMs": 821,
+      "statusCode": 403,
+      "responseTimeMs": 301,
       "error": null,
       "attempts": 1
     },
@@ -22,8 +22,8 @@
       "since": "2026-12-13T08:23:45Z",
       "statusCode": null,
       "responseTimeMs": null,
-      "error": "Connection reset",
-      "attempts": 3
+      "error": "Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms)",
+      "attempts": 1
     },
     {
       "id": "banque-misr",
@@ -33,7 +33,7 @@
       "status": "up",
       "since": "2026-12-02T12:59:11Z",
       "statusCode": 200,
-      "responseTimeMs": 2176,
+      "responseTimeMs": 1061,
       "error": null,
       "attempts": 1
     },
@@ -45,7 +45,7 @@
       "status": "up",
       "since": "2026-11-19T18:23:55Z",
       "statusCode": 200,
-      "responseTimeMs": 2638,
+      "responseTimeMs": 510,
       "error": null,
       "attempts": 1
     },
@@ -56,8 +56,8 @@
       "url": "https://fawry.com/",
       "status": "up",
       "since": "2026-12-12T12:45:00Z",
-      "statusCode": 301,
-      "responseTimeMs": 2905,
+      "statusCode": 200,
+      "responseTimeMs": 800,
       "error": null,
       "attempts": 1
     },
@@ -78,12 +78,12 @@
       "name": "Egyptian Tax Authority",
       "category": "Government",
       "url": "https://www.eta.gov.eg/",
-      "status": "down",
-      "since": "2026-12-13T08:23:45Z",
-      "statusCode": null,
-      "responseTimeMs": null,
-      "error": "Connection reset",
-      "attempts": 3
+      "status": "up",
+      "since": "2026-12-13T09:01:33Z",
+      "statusCode": 301,
+      "responseTimeMs": 1341,
+      "error": null,
+      "attempts": 1
     },
     {
       "id": "capmas",
@@ -93,7 +93,7 @@
       "status": "up",
       "since": "2026-12-05T13:49:48Z",
       "statusCode": 200,
-      "responseTimeMs": 2786,
+      "responseTimeMs": 1286,
       "error": null,
       "attempts": 1
     },
@@ -105,7 +105,7 @@
       "status": "up",
       "since": "2026-11-25T21:08:40Z",
       "statusCode": 302,
-      "responseTimeMs": 2511,
+      "responseTimeMs": 1289,
       "error": null,
       "attempts": 1
     },
@@ -117,7 +117,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 301,
-      "responseTimeMs": 2617,
+      "responseTimeMs": 1285,
       "error": null,
       "attempts": 1
     },
@@ -129,7 +129,7 @@
       "status": "up",
       "since": "2026-11-18T18:52:45Z",
       "statusCode": 301,
-      "responseTimeMs": 3003,
+      "responseTimeMs": 1496,
       "error": null,
       "attempts": 1
     },
@@ -141,7 +141,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 3234,
+      "responseTimeMs": 1699,
       "error": null,
       "attempts": 1
     },
@@ -153,7 +153,7 @@
       "status": "up",
       "since": "2026-12-12T12:45:00Z",
       "statusCode": 302,
-      "responseTimeMs": 2700,
+      "responseTimeMs": 1063,
       "error": null,
       "attempts": 1
     },
@@ -165,7 +165,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 403,
-      "responseTimeMs": 2519,
+      "responseTimeMs": 967,
       "error": null,
       "attempts": 1
     },
@@ -177,7 +177,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 2750,
+      "responseTimeMs": 1071,
       "error": null,
       "attempts": 1
     },
@@ -188,8 +188,8 @@
       "url": "https://www.masrawy.com/",
       "status": "up",
       "since": "2026-11-18T18:42:01Z",
-      "statusCode": 200,
-      "responseTimeMs": 2688,
+      "statusCode": 403,
+      "responseTimeMs": 971,
       "error": null,
       "attempts": 1
     },
@@ -201,7 +201,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 3869,
+      "responseTimeMs": 3502,
       "error": null,
       "attempts": 1
     }
