@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T19:25:35Z",
+  "checkedAt": "2026-12-15T20:23:05Z",
   "sites": [
     {
       "id": "cbe",
@@ -9,7 +9,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 485,
+      "responseTimeMs": 331,
       "error": null,
       "attempts": 1
     },
@@ -21,7 +21,7 @@
       "status": "up",
       "since": "2026-12-15T11:53:40Z",
       "statusCode": 302,
-      "responseTimeMs": 893,
+      "responseTimeMs": 724,
       "error": null,
       "attempts": 1
     },
@@ -33,7 +33,7 @@
       "status": "up",
       "since": "2026-12-02T12:59:11Z",
       "statusCode": 200,
-      "responseTimeMs": 3026,
+      "responseTimeMs": 2126,
       "error": null,
       "attempts": 1
     },
@@ -45,7 +45,7 @@
       "status": "up",
       "since": "2026-11-19T18:23:55Z",
       "statusCode": 200,
-      "responseTimeMs": 717,
+      "responseTimeMs": 445,
       "error": null,
       "attempts": 1
     },
@@ -57,7 +57,7 @@
       "status": "up",
       "since": "2026-12-13T12:23:11Z",
       "statusCode": 301,
-      "responseTimeMs": 2542,
+      "responseTimeMs": 1814,
       "error": null,
       "attempts": 1
     },
@@ -78,12 +78,12 @@
       "name": "Egyptian Tax Authority",
       "category": "Government",
       "url": "https://www.eta.gov.eg/",
-      "status": "up",
-      "since": "2026-12-13T09:01:33Z",
-      "statusCode": 301,
-      "responseTimeMs": 2823,
-      "error": null,
-      "attempts": 1
+      "status": "down",
+      "since": "2026-12-15T20:23:05Z",
+      "statusCode": null,
+      "responseTimeMs": null,
+      "error": "C0CC09A2437F0000:error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:918:SSL alert number 40\n",
+      "attempts": 3
     },
     {
       "id": "capmas",
@@ -93,7 +93,7 @@
       "status": "up",
       "since": "2026-12-05T13:49:48Z",
       "statusCode": 200,
-      "responseTimeMs": 2666,
+      "responseTimeMs": 1935,
       "error": null,
       "attempts": 1
     },
@@ -105,7 +105,7 @@
       "status": "up",
       "since": "2026-11-25T21:08:40Z",
       "statusCode": 302,
-      "responseTimeMs": 2896,
+      "responseTimeMs": 1859,
       "error": null,
       "attempts": 1
     },
@@ -117,7 +117,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 301,
-      "responseTimeMs": 2839,
+      "responseTimeMs": 2769,
       "error": null,
       "attempts": 1
     },
@@ -129,7 +129,7 @@
       "status": "up",
       "since": "2026-11-18T18:52:45Z",
       "statusCode": 301,
-      "responseTimeMs": 2704,
+      "responseTimeMs": 2011,
       "error": null,
       "attempts": 1
     },
@@ -141,7 +141,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 3597,
+      "responseTimeMs": 2271,
       "error": null,
       "attempts": 1
     },
@@ -153,7 +153,7 @@
       "status": "up",
       "since": "2026-12-12T12:45:00Z",
       "statusCode": 302,
-      "responseTimeMs": 2725,
+      "responseTimeMs": 1655,
       "error": null,
       "attempts": 1
     },
@@ -165,7 +165,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 403,
-      "responseTimeMs": 2261,
+      "responseTimeMs": 1534,
       "error": null,
       "attempts": 1
     },
@@ -177,7 +177,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 2499,
+      "responseTimeMs": 1677,
       "error": null,
       "attempts": 1
     },
@@ -188,8 +188,8 @@
       "url": "https://www.masrawy.com/",
       "status": "up",
       "since": "2026-11-18T18:42:01Z",
-      "statusCode": 200,
-      "responseTimeMs": 2505,
+      "statusCode": 403,
+      "responseTimeMs": 1550,
       "error": null,
       "attempts": 1
     },
@@ -201,7 +201,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 3399,
+      "responseTimeMs": 2609,
       "error": null,
       "attempts": 1
     }
