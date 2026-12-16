@@ -1,6 +1,12 @@
 [
   {
     "site": "nbe",
+    "startedAt": "2026-12-16T05:15:23Z",
+    "resolvedAt": null,
+    "cause": "Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms)"
+  },
+  {
+    "site": "nbe",
     "startedAt": "2026-12-16T00:32:32Z",
     "resolvedAt": "2026-12-16T01:40:00Z",
     "cause": "Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms)"

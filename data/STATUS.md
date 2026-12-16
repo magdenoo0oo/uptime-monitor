@@ -4,18 +4,18 @@ Checked 20–30 times a day by [`collect.yml`](../.github/workflows/collect.yml)
 (exponential-backoff retries before a site counts as down). **Up** = the server answered with a status below 500
 within 15 s. Probes run from GitHub Actions runners (outside Egypt), so sites that block foreign traffic aren't listed.
 
-_Last check: 2026-12-16T03:46:51Z_
+_Last check: 2026-12-16T05:15:23Z_
 
 |  | Site | Category | Today | 7 days | 30 days | p95 (7d) |
 |---|---|---|---|---|---|---|
 | 🟢 | Central Bank of Egypt | Banks | 100% | 100% | 100% | 872 ms |
-| 🟢 | National Bank of Egypt | Banks | 75.00% | 92.81% | 98.29% | 1452 ms |
-| 🟢 | Banque Misr | Banks | 100% | 100% | 99.00% | 2700 ms |
+| 🔴 | National Bank of Egypt | Banks | 60.00% | 92.21% | 98.15% | 1452 ms |
+| 🟢 | Banque Misr | Banks | 100% | 100% | 99.01% | 2700 ms |
 | 🟢 | CIB | Banks | 100% | 100% | 99.86% | 3590 ms |
-| 🟢 | Fawry | Payments | 100% | 98.69% | 98.86% | 3557 ms |
-| 🔴 | Digital Egypt | Government | 0.00% | 1.31% | 0.57% | 1455 ms |
-| 🟢 | Egyptian Tax Authority | Government | 100% | 98.69% | 99.00% | 2792 ms |
-| 🟢 | CAPMAS | Government | 100% | 100% | 92.32% | 3190 ms |
+| 🟢 | Fawry | Payments | 100% | 98.70% | 98.86% | 3557 ms |
+| 🔴 | Digital Egypt | Government | 0.00% | 1.30% | 0.57% | 1455 ms |
+| 🟢 | Egyptian Tax Authority | Government | 100% | 98.70% | 99.01% | 2792 ms |
+| 🟢 | CAPMAS | Government | 100% | 100% | 92.33% | 3190 ms |
 | 🟢 | Vodafone Egypt | Telecom | 100% | 100% | 99.72% | 3156 ms |
 | 🟢 | Orange Egypt | Telecom | 100% | 100% | 100% | 3344 ms |
 | 🟢 | e& Egypt | Telecom | 100% | 100% | 99.86% | 3392 ms |
@@ -30,6 +30,7 @@ _Last check: 2026-12-16T03:46:51Z_
 
 | Site | Started (UTC) | Resolved (UTC) | Cause |
 |---|---|---|---|
+| National Bank of Egypt | 2026-12-16T05:15:23Z | ongoing | Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms) |
 | National Bank of Egypt | 2026-12-16T00:32:32Z | 2026-12-16T01:40:00Z | Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms) |
 | Egyptian Tax Authority | 2026-12-15T20:23:05Z | 2026-12-15T21:37:18Z | C0CC09A2437F0000:error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:918:SSL alert number 40
  |
@@ -45,4 +46,3 @@ _Last check: 2026-12-16T03:46:51Z_
 | Fawry | 2026-12-12T11:32:57Z | 2026-12-12T12:45:00Z | Timeout after 15000ms |
 | Digital Egypt | 2026-12-11T20:09:03Z | 2026-12-12T18:04:42Z | Connect Timeout Error (attempted address: digital.gov.eg:443, timeout: 10000ms) |
 | National Bank of Egypt | 2026-12-11T07:06:14Z | 2026-12-11T07:58:00Z | Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms) |
-| National Bank of Egypt | 2026-12-10T16:50:05Z | 2026-12-10T17:58:53Z | Connection reset |
