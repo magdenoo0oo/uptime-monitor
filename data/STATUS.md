@@ -4,19 +4,19 @@ Checked 20–30 times a day by [`collect.yml`](../.github/workflows/collect.yml)
 (exponential-backoff retries before a site counts as down). **Up** = the server answered with a status below 500
 within 15 s. Probes run from GitHub Actions runners (outside Egypt), so sites that block foreign traffic aren't listed.
 
-_Last check: 2026-12-16T15:09:54Z_
+_Last check: 2026-12-16T16:22:03Z_
 
 |  | Site | Category | Today | 7 days | 30 days | p95 (7d) |
 |---|---|---|---|---|---|---|
 | 🟢 | Central Bank of Egypt | Banks | 100% | 100% | 100% | 872 ms |
-| 🟢 | National Bank of Egypt | Banks | 73.33% | 91.46% | 97.90% | 1463 ms |
+| 🔴 | National Bank of Egypt | Banks | 68.75% | 90.91% | 97.76% | 1463 ms |
 | 🟢 | Banque Misr | Banks | 100% | 100% | 99.02% | 2767 ms |
 | 🟢 | CIB | Banks | 100% | 100% | 99.86% | 3643 ms |
-| 🟢 | Fawry | Payments | 100% | 98.78% | 98.88% | 3431 ms |
-| 🔴 | Digital Egypt | Government | 6.67% | 1.83% | 0.70% | 2804 ms |
-| 🟢 | Egyptian Tax Authority | Government | 100% | 98.78% | 99.02% | 2792 ms |
-| 🟢 | CAPMAS | Government | 100% | 100% | 92.44% | 3190 ms |
-| 🟢 | Vodafone Egypt | Telecom | 93.33% | 99.39% | 99.58% | 3152 ms |
+| 🟢 | Fawry | Payments | 100% | 98.79% | 98.88% | 3431 ms |
+| 🔴 | Digital Egypt | Government | 6.25% | 1.82% | 0.70% | 2804 ms |
+| 🟢 | Egyptian Tax Authority | Government | 100% | 98.79% | 99.02% | 2792 ms |
+| 🟢 | CAPMAS | Government | 100% | 100% | 92.45% | 3190 ms |
+| 🟢 | Vodafone Egypt | Telecom | 93.75% | 99.39% | 99.58% | 3152 ms |
 | 🟢 | Orange Egypt | Telecom | 100% | 100% | 100% | 3344 ms |
 | 🟢 | e& Egypt | Telecom | 100% | 100% | 99.86% | 3392 ms |
 | 🟢 | WE (Telecom Egypt) | Telecom | 100% | 100% | 100% | 5866 ms |
@@ -30,6 +30,7 @@ _Last check: 2026-12-16T15:09:54Z_
 
 | Site | Started (UTC) | Resolved (UTC) | Cause |
 |---|---|---|---|
+| National Bank of Egypt | 2026-12-16T16:22:03Z | ongoing | Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms) |
 | National Bank of Egypt | 2026-12-16T11:16:42Z | 2026-12-16T13:03:10Z | Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms) |
 | Digital Egypt | 2026-12-16T10:23:39Z | ongoing | Connect Timeout Error (attempted address: digital.gov.eg:443, timeout: 10000ms) |
 | Vodafone Egypt | 2026-12-16T08:48:27Z | 2026-12-16T10:23:39Z | Unexpected status 555 |
@@ -45,4 +46,3 @@ _Last check: 2026-12-16T15:09:54Z_
 | Egyptian Tax Authority | 2026-12-13T08:23:45Z | 2026-12-13T09:01:33Z | Connection reset |
 | National Bank of Egypt | 2026-12-13T08:23:45Z | 2026-12-13T10:48:15Z | Connection reset |
 | Digital Egypt | 2026-12-12T19:17:09Z | 2026-12-16T08:48:27Z | Connect Timeout Error (attempted address: digital.gov.eg:443, timeout: 10000ms) |
-| EgyptAir | 2026-12-12T11:32:57Z | 2026-12-12T12:45:00Z | Unexpected status 530 |
