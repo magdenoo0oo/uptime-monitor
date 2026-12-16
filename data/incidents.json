@@ -1,5 +1,11 @@
 [
   {
+    "site": "vodafone",
+    "startedAt": "2026-12-16T08:48:27Z",
+    "resolvedAt": null,
+    "cause": "Unexpected status 555"
+  },
+  {
     "site": "nbe",
     "startedAt": "2026-12-16T05:15:23Z",
     "resolvedAt": "2026-12-16T06:08:18Z",
@@ -62,7 +68,7 @@
   {
     "site": "digital-egypt",
     "startedAt": "2026-12-12T19:17:09Z",
-    "resolvedAt": null,
+    "resolvedAt": "2026-12-16T08:48:27Z",
     "cause": "Connect Timeout Error (attempted address: digital.gov.eg:443, timeout: 10000ms)"
   },
   {
