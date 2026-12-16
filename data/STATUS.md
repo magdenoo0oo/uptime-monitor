@@ -4,32 +4,33 @@ Checked 20–30 times a day by [`collect.yml`](../.github/workflows/collect.yml)
 (exponential-backoff retries before a site counts as down). **Up** = the server answered with a status below 500
 within 15 s. Probes run from GitHub Actions runners (outside Egypt), so sites that block foreign traffic aren't listed.
 
-_Last check: 2026-12-16T10:23:39Z_
+_Last check: 2026-12-16T11:16:42Z_
 
 |  | Site | Category | Today | 7 days | 30 days | p95 (7d) |
 |---|---|---|---|---|---|---|
-| 🟢 | Central Bank of Egypt | Banks | 100% | 100% | 100% | 889 ms |
-| 🟢 | National Bank of Egypt | Banks | 80.00% | 92.45% | 98.17% | 1463 ms |
-| 🟢 | Banque Misr | Banks | 100% | 100% | 99.01% | 2857 ms |
-| 🟢 | CIB | Banks | 100% | 100% | 99.86% | 3643 ms |
-| 🟢 | Fawry | Payments | 100% | 98.74% | 98.87% | 3557 ms |
-| 🔴 | Digital Egypt | Government | 10.00% | 1.89% | 0.70% | 2804 ms |
-| 🟢 | Egyptian Tax Authority | Government | 100% | 98.74% | 99.01% | 2823 ms |
-| 🟢 | CAPMAS | Government | 100% | 100% | 92.38% | 3199 ms |
-| 🟢 | Vodafone Egypt | Telecom | 90.00% | 99.37% | 99.58% | 3156 ms |
-| 🟢 | Orange Egypt | Telecom | 100% | 100% | 100% | 3365 ms |
-| 🟢 | e& Egypt | Telecom | 100% | 100% | 99.86% | 3542 ms |
-| 🟢 | WE (Telecom Egypt) | Telecom | 100% | 100% | 100% | 5893 ms |
-| 🟢 | EgyptAir | Travel | 100% | 99.37% | 99.86% | 3748 ms |
-| 🟢 | Al-Ahram | News | 100% | 100% | 100% | 3617 ms |
-| 🟢 | Youm7 | News | 100% | 100% | 100% | 3914 ms |
-| 🟢 | Masrawy | News | 100% | 100% | 99.86% | 3834 ms |
-| 🟢 | Cairo University | Education | 100% | 100% | 100% | 4872 ms |
+| 🟢 | Central Bank of Egypt | Banks | 100% | 100% | 100% | 872 ms |
+| 🔴 | National Bank of Egypt | Banks | 72.73% | 91.88% | 98.03% | 1463 ms |
+| 🟢 | Banque Misr | Banks | 100% | 100% | 99.01% | 2767 ms |
+| 🟢 | CIB | Banks | 100% | 100% | 99.86% | 3590 ms |
+| 🟢 | Fawry | Payments | 100% | 98.75% | 98.87% | 3557 ms |
+| 🔴 | Digital Egypt | Government | 9.09% | 1.88% | 0.70% | 2804 ms |
+| 🟢 | Egyptian Tax Authority | Government | 100% | 98.75% | 99.01% | 2823 ms |
+| 🟢 | CAPMAS | Government | 100% | 100% | 92.39% | 3190 ms |
+| 🟢 | Vodafone Egypt | Telecom | 90.91% | 99.38% | 99.58% | 3156 ms |
+| 🟢 | Orange Egypt | Telecom | 100% | 100% | 100% | 3344 ms |
+| 🟢 | e& Egypt | Telecom | 100% | 100% | 99.86% | 3392 ms |
+| 🟢 | WE (Telecom Egypt) | Telecom | 100% | 100% | 100% | 5866 ms |
+| 🟢 | EgyptAir | Travel | 100% | 99.38% | 99.86% | 3748 ms |
+| 🟢 | Al-Ahram | News | 100% | 100% | 100% | 3497 ms |
+| 🟢 | Youm7 | News | 100% | 100% | 100% | 3843 ms |
+| 🟢 | Masrawy | News | 100% | 100% | 99.86% | 3826 ms |
+| 🟢 | Cairo University | Education | 100% | 100% | 100% | 4763 ms |
 
 ## Recent incidents
 
 | Site | Started (UTC) | Resolved (UTC) | Cause |
 |---|---|---|---|
+| National Bank of Egypt | 2026-12-16T11:16:42Z | ongoing | Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms) |
 | Digital Egypt | 2026-12-16T10:23:39Z | ongoing | Connect Timeout Error (attempted address: digital.gov.eg:443, timeout: 10000ms) |
 | Vodafone Egypt | 2026-12-16T08:48:27Z | 2026-12-16T10:23:39Z | Unexpected status 555 |
 | National Bank of Egypt | 2026-12-16T05:15:23Z | 2026-12-16T06:08:18Z | Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms) |
@@ -45,4 +46,3 @@ _Last check: 2026-12-16T10:23:39Z_
 | National Bank of Egypt | 2026-12-13T08:23:45Z | 2026-12-13T10:48:15Z | Connection reset |
 | Digital Egypt | 2026-12-12T19:17:09Z | 2026-12-16T08:48:27Z | Connect Timeout Error (attempted address: digital.gov.eg:443, timeout: 10000ms) |
 | EgyptAir | 2026-12-12T11:32:57Z | 2026-12-12T12:45:00Z | Unexpected status 530 |
-| Fawry | 2026-12-12T11:32:57Z | 2026-12-12T12:45:00Z | Timeout after 15000ms |
