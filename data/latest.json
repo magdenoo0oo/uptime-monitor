@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T22:33:57Z",
+  "checkedAt": "2026-12-16T00:32:32Z",
   "sites": [
     {
       "id": "cbe",
@@ -8,8 +8,8 @@
       "url": "https://www.cbe.org.eg/",
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
-      "statusCode": 200,
-      "responseTimeMs": 500,
+      "statusCode": 403,
+      "responseTimeMs": 429,
       "error": null,
       "attempts": 1
     },
@@ -18,12 +18,12 @@
       "name": "National Bank of Egypt",
       "category": "Banks",
       "url": "https://www.nbe.com.eg/",
-      "status": "up",
-      "since": "2026-12-15T11:53:40Z",
-      "statusCode": 302,
-      "responseTimeMs": 897,
-      "error": null,
-      "attempts": 1
+      "status": "down",
+      "since": "2026-12-16T00:32:32Z",
+      "statusCode": null,
+      "responseTimeMs": null,
+      "error": "Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms)",
+      "attempts": 3
     },
     {
       "id": "banque-misr",
@@ -33,7 +33,7 @@
       "status": "up",
       "since": "2026-12-02T12:59:11Z",
       "statusCode": 200,
-      "responseTimeMs": 2700,
+      "responseTimeMs": 1663,
       "error": null,
       "attempts": 1
     },
@@ -45,7 +45,7 @@
       "status": "up",
       "since": "2026-11-19T18:23:55Z",
       "statusCode": 200,
-      "responseTimeMs": 664,
+      "responseTimeMs": 567,
       "error": null,
       "attempts": 1
     },
@@ -57,7 +57,7 @@
       "status": "up",
       "since": "2026-12-13T12:23:11Z",
       "statusCode": 200,
-      "responseTimeMs": 1580,
+      "responseTimeMs": 1182,
       "error": null,
       "attempts": 1
     },
@@ -81,7 +81,7 @@
       "status": "up",
       "since": "2026-12-15T21:37:18Z",
       "statusCode": 301,
-      "responseTimeMs": 2240,
+      "responseTimeMs": 3081,
       "error": null,
       "attempts": 1
     },
@@ -93,7 +93,7 @@
       "status": "up",
       "since": "2026-12-05T13:49:48Z",
       "statusCode": 200,
-      "responseTimeMs": 2438,
+      "responseTimeMs": 3199,
       "error": null,
       "attempts": 1
     },
@@ -105,7 +105,7 @@
       "status": "up",
       "since": "2026-11-25T21:08:40Z",
       "statusCode": 302,
-      "responseTimeMs": 2612,
+      "responseTimeMs": 3152,
       "error": null,
       "attempts": 1
     },
@@ -117,7 +117,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 301,
-      "responseTimeMs": 2360,
+      "responseTimeMs": 3250,
       "error": null,
       "attempts": 1
     },
@@ -129,7 +129,7 @@
       "status": "up",
       "since": "2026-11-18T18:52:45Z",
       "statusCode": 301,
-      "responseTimeMs": 2537,
+      "responseTimeMs": 3373,
       "error": null,
       "attempts": 1
     },
@@ -141,7 +141,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 2999,
+      "responseTimeMs": 3740,
       "error": null,
       "attempts": 1
     },
@@ -153,7 +153,7 @@
       "status": "up",
       "since": "2026-12-12T12:45:00Z",
       "statusCode": 302,
-      "responseTimeMs": 2300,
+      "responseTimeMs": 3166,
       "error": null,
       "attempts": 1
     },
@@ -165,7 +165,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 403,
-      "responseTimeMs": 1795,
+      "responseTimeMs": 2988,
       "error": null,
       "attempts": 1
     },
@@ -177,7 +177,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 2014,
+      "responseTimeMs": 3117,
       "error": null,
       "attempts": 1
     },
@@ -188,8 +188,8 @@
       "url": "https://www.masrawy.com/",
       "status": "up",
       "since": "2026-11-18T18:42:01Z",
-      "statusCode": 200,
-      "responseTimeMs": 1960,
+      "statusCode": 403,
+      "responseTimeMs": 3031,
       "error": null,
       "attempts": 1
     },
@@ -201,7 +201,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 2732,
+      "responseTimeMs": 3716,
       "error": null,
       "attempts": 1
     }
