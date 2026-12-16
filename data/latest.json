@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T08:48:27Z",
+  "checkedAt": "2026-12-16T10:23:39Z",
   "sites": [
     {
       "id": "cbe",
@@ -9,7 +9,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 1186,
+      "responseTimeMs": 504,
       "error": null,
       "attempts": 1
     },
@@ -21,7 +21,7 @@
       "status": "up",
       "since": "2026-12-16T06:08:18Z",
       "statusCode": 302,
-      "responseTimeMs": 1623,
+      "responseTimeMs": 903,
       "error": null,
       "attempts": 1
     },
@@ -33,7 +33,7 @@
       "status": "up",
       "since": "2026-12-02T12:59:11Z",
       "statusCode": 200,
-      "responseTimeMs": 3233,
+      "responseTimeMs": 1960,
       "error": null,
       "attempts": 1
     },
@@ -45,7 +45,7 @@
       "status": "up",
       "since": "2026-11-19T18:23:55Z",
       "statusCode": 200,
-      "responseTimeMs": 3715,
+      "responseTimeMs": 695,
       "error": null,
       "attempts": 1
     },
@@ -57,7 +57,7 @@
       "status": "up",
       "since": "2026-12-13T12:23:11Z",
       "statusCode": 301,
-      "responseTimeMs": 3350,
+      "responseTimeMs": 2532,
       "error": null,
       "attempts": 1
     },
@@ -66,12 +66,12 @@
       "name": "Digital Egypt",
       "category": "Government",
       "url": "https://digital.gov.eg/",
-      "status": "up",
-      "since": "2026-12-16T08:48:27Z",
-      "statusCode": 200,
-      "responseTimeMs": 2804,
-      "error": null,
-      "attempts": 1
+      "status": "down",
+      "since": "2026-12-16T10:23:39Z",
+      "statusCode": null,
+      "responseTimeMs": null,
+      "error": "Connect Timeout Error (attempted address: digital.gov.eg:443, timeout: 10000ms)",
+      "attempts": 3
     },
     {
       "id": "eta",
@@ -81,7 +81,7 @@
       "status": "up",
       "since": "2026-12-15T21:37:18Z",
       "statusCode": 301,
-      "responseTimeMs": 3082,
+      "responseTimeMs": 2187,
       "error": null,
       "attempts": 1
     },
@@ -93,7 +93,7 @@
       "status": "up",
       "since": "2026-12-05T13:49:48Z",
       "statusCode": 200,
-      "responseTimeMs": 4077,
+      "responseTimeMs": 2327,
       "error": null,
       "attempts": 1
     },
@@ -102,12 +102,12 @@
       "name": "Vodafone Egypt",
       "category": "Telecom",
       "url": "https://web.vodafone.com.eg/",
-      "status": "down",
-      "since": "2026-12-16T08:48:27Z",
-      "statusCode": 555,
-      "responseTimeMs": 743,
-      "error": "Unexpected status 555",
-      "attempts": 3
+      "status": "up",
+      "since": "2026-12-16T10:23:39Z",
+      "statusCode": 302,
+      "responseTimeMs": 2091,
+      "error": null,
+      "attempts": 1
     },
     {
       "id": "orange",
@@ -117,7 +117,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 301,
-      "responseTimeMs": 4134,
+      "responseTimeMs": 2094,
       "error": null,
       "attempts": 1
     },
@@ -129,7 +129,7 @@
       "status": "up",
       "since": "2026-11-18T18:52:45Z",
       "statusCode": 301,
-      "responseTimeMs": 4826,
+      "responseTimeMs": 2452,
       "error": null,
       "attempts": 1
     },
@@ -141,7 +141,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 6814,
+      "responseTimeMs": 2767,
       "error": null,
       "attempts": 1
     },
@@ -153,7 +153,7 @@
       "status": "up",
       "since": "2026-12-12T12:45:00Z",
       "statusCode": 302,
-      "responseTimeMs": 4947,
+      "responseTimeMs": 2647,
       "error": null,
       "attempts": 1
     },
@@ -165,7 +165,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 403,
-      "responseTimeMs": 4593,
+      "responseTimeMs": 1682,
       "error": null,
       "attempts": 1
     },
@@ -177,7 +177,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 5000,
+      "responseTimeMs": 1916,
       "error": null,
       "attempts": 1
     },
@@ -189,7 +189,7 @@
       "status": "up",
       "since": "2026-11-18T18:42:01Z",
       "statusCode": 200,
-      "responseTimeMs": 5011,
+      "responseTimeMs": 1742,
       "error": null,
       "attempts": 1
     },
@@ -201,7 +201,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 6647,
+      "responseTimeMs": 2994,
       "error": null,
       "attempts": 1
     }
