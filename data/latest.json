@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T05:15:23Z",
+  "checkedAt": "2026-12-16T06:08:18Z",
   "sites": [
     {
       "id": "cbe",
@@ -8,8 +8,8 @@
       "url": "https://www.cbe.org.eg/",
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
-      "statusCode": 403,
-      "responseTimeMs": 534,
+      "statusCode": 200,
+      "responseTimeMs": 431,
       "error": null,
       "attempts": 1
     },
@@ -18,12 +18,12 @@
       "name": "National Bank of Egypt",
       "category": "Banks",
       "url": "https://www.nbe.com.eg/",
-      "status": "down",
-      "since": "2026-12-16T05:15:23Z",
-      "statusCode": null,
-      "responseTimeMs": null,
-      "error": "Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms)",
-      "attempts": 3
+      "status": "up",
+      "since": "2026-12-16T06:08:18Z",
+      "statusCode": 302,
+      "responseTimeMs": 668,
+      "error": null,
+      "attempts": 1
     },
     {
       "id": "banque-misr",
@@ -33,7 +33,7 @@
       "status": "up",
       "since": "2026-12-02T12:59:11Z",
       "statusCode": 200,
-      "responseTimeMs": 2321,
+      "responseTimeMs": 1601,
       "error": null,
       "attempts": 1
     },
@@ -45,7 +45,7 @@
       "status": "up",
       "since": "2026-11-19T18:23:55Z",
       "statusCode": 200,
-      "responseTimeMs": 549,
+      "responseTimeMs": 2366,
       "error": null,
       "attempts": 1
     },
@@ -57,7 +57,7 @@
       "status": "up",
       "since": "2026-12-13T12:23:11Z",
       "statusCode": 301,
-      "responseTimeMs": 1917,
+      "responseTimeMs": 2602,
       "error": null,
       "attempts": 1
     },
@@ -81,7 +81,7 @@
       "status": "up",
       "since": "2026-12-15T21:37:18Z",
       "statusCode": 301,
-      "responseTimeMs": 2019,
+      "responseTimeMs": 1534,
       "error": null,
       "attempts": 1
     },
@@ -93,7 +93,7 @@
       "status": "up",
       "since": "2026-12-05T13:49:48Z",
       "statusCode": 200,
-      "responseTimeMs": 2118,
+      "responseTimeMs": 1855,
       "error": null,
       "attempts": 1
     },
@@ -105,7 +105,7 @@
       "status": "up",
       "since": "2026-11-25T21:08:40Z",
       "statusCode": 302,
-      "responseTimeMs": 2249,
+      "responseTimeMs": 1828,
       "error": null,
       "attempts": 1
     },
@@ -117,7 +117,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 301,
-      "responseTimeMs": 2233,
+      "responseTimeMs": 1917,
       "error": null,
       "attempts": 1
     },
@@ -129,7 +129,7 @@
       "status": "up",
       "since": "2026-11-18T18:52:45Z",
       "statusCode": 301,
-      "responseTimeMs": 2417,
+      "responseTimeMs": 2058,
       "error": null,
       "attempts": 1
     },
@@ -141,7 +141,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 2691,
+      "responseTimeMs": 4511,
       "error": null,
       "attempts": 1
     },
@@ -153,7 +153,7 @@
       "status": "up",
       "since": "2026-12-12T12:45:00Z",
       "statusCode": 302,
-      "responseTimeMs": 2123,
+      "responseTimeMs": 1890,
       "error": null,
       "attempts": 1
     },
@@ -165,7 +165,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 403,
-      "responseTimeMs": 1682,
+      "responseTimeMs": 1839,
       "error": null,
       "attempts": 1
     },
@@ -177,7 +177,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 1899,
+      "responseTimeMs": 2021,
       "error": null,
       "attempts": 1
     },
@@ -189,7 +189,7 @@
       "status": "up",
       "since": "2026-11-18T18:42:01Z",
       "statusCode": 200,
-      "responseTimeMs": 1875,
+      "responseTimeMs": 2019,
       "error": null,
       "attempts": 1
     },
@@ -201,7 +201,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 2570,
+      "responseTimeMs": 2601,
       "error": null,
       "attempts": 1
     }
