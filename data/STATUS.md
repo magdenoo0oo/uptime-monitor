@@ -4,18 +4,18 @@ Checked 20–30 times a day by [`collect.yml`](../.github/workflows/collect.yml)
 (exponential-backoff retries before a site counts as down). **Up** = the server answered with a status below 500
 within 15 s. Probes run from GitHub Actions runners (outside Egypt), so sites that block foreign traffic aren't listed.
 
-_Last check: 2026-12-17T11:19:22Z_
+_Last check: 2026-12-17T11:55:23Z_
 
 |  | Site | Category | Today | 7 days | 30 days | p95 (7d) |
 |---|---|---|---|---|---|---|
 | 🟢 | Central Bank of Egypt | Banks | 100% | 100% | 100% | 900 ms |
-| 🟢 | National Bank of Egypt | Banks | 100% | 91.30% | 97.58% | 1567 ms |
-| 🟢 | Banque Misr | Banks | 100% | 100% | 99.00% | 2857 ms |
+| 🟢 | National Bank of Egypt | Banks | 100% | 91.36% | 97.58% | 1567 ms |
+| 🟢 | Banque Misr | Banks | 100% | 100% | 99.01% | 2857 ms |
 | 🟢 | CIB | Banks | 100% | 100% | 99.86% | 3590 ms |
-| 🟢 | Fawry | Payments | 100% | 98.76% | 99.00% | 3379 ms |
-| 🔴 | Digital Egypt | Government | 0.00% | 1.86% | 0.71% | 2804 ms |
-| 🟢 | Egyptian Tax Authority | Government | 100% | 98.76% | 99.00% | 3081 ms |
-| 🟢 | CAPMAS | Government | 100% | 100% | 92.32% | 3202 ms |
+| 🟢 | Fawry | Payments | 100% | 98.77% | 99.01% | 3351 ms |
+| 🔴 | Digital Egypt | Government | 0.00% | 1.85% | 0.71% | 2804 ms |
+| 🟢 | Egyptian Tax Authority | Government | 100% | 98.77% | 99.01% | 2823 ms |
+| 🟢 | CAPMAS | Government | 100% | 100% | 92.33% | 3202 ms |
 | 🟢 | Vodafone Egypt | Telecom | 100% | 99.38% | 99.57% | 3156 ms |
 | 🟢 | Orange Egypt | Telecom | 100% | 100% | 100% | 3366 ms |
 | 🟢 | e& Egypt | Telecom | 100% | 100% | 99.86% | 3542 ms |
