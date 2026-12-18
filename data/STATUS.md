@@ -4,18 +4,18 @@ Checked 20–30 times a day by [`collect.yml`](../.github/workflows/collect.yml)
 (exponential-backoff retries before a site counts as down). **Up** = the server answered with a status below 500
 within 15 s. Probes run from GitHub Actions runners (outside Egypt), so sites that block foreign traffic aren't listed.
 
-_Last check: 2026-12-18T16:04:08Z_
+_Last check: 2026-12-18T17:19:23Z_
 
 |  | Site | Category | Today | 7 days | 30 days | p95 (7d) |
 |---|---|---|---|---|---|---|
 | 🟢 | Central Bank of Egypt | Banks | 100% | 100% | 100% | 872 ms |
-| 🟢 | National Bank of Egypt | Banks | 100% | 91.92% | 97.61% | 1633 ms |
+| 🟢 | National Bank of Egypt | Banks | 100% | 91.97% | 97.62% | 1662 ms |
 | 🟢 | Banque Misr | Banks | 100% | 100% | 99.02% | 3026 ms |
 | 🟢 | CIB | Banks | 100% | 100% | 99.86% | 3499 ms |
-| 🟢 | Fawry | Payments | 100% | 98.76% | 99.02% | 3674 ms |
-| 🔴 | Digital Egypt | Government | 0.00% | 1.86% | 0.84% | 2804 ms |
-| 🟢 | Egyptian Tax Authority | Government | 100% | 98.76% | 99.02% | 3082 ms |
-| 🟢 | CAPMAS | Government | 100% | 100% | 92.42% | 3199 ms |
+| 🟢 | Fawry | Payments | 100% | 98.77% | 99.02% | 3557 ms |
+| 🔴 | Digital Egypt | Government | 0.00% | 1.85% | 0.84% | 2804 ms |
+| 🟢 | Egyptian Tax Authority | Government | 100% | 98.77% | 99.02% | 3081 ms |
+| 🟢 | CAPMAS | Government | 100% | 100% | 92.43% | 3199 ms |
 | 🟢 | Vodafone Egypt | Telecom | 100% | 99.38% | 99.58% | 3152 ms |
 | 🟢 | Orange Egypt | Telecom | 100% | 100% | 100% | 3514 ms |
 | 🟢 | e& Egypt | Telecom | 100% | 100% | 100% | 3542 ms |
@@ -24,12 +24,13 @@ _Last check: 2026-12-18T16:04:08Z_
 | 🟢 | Al-Ahram | News | 100% | 100% | 100% | 3497 ms |
 | 🟢 | Youm7 | News | 100% | 100% | 100% | 3914 ms |
 | 🟢 | Masrawy | News | 100% | 100% | 100% | 3634 ms |
-| 🟢 | Cairo University | Education | 100% | 100% | 100% | 4763 ms |
+| 🔴 | Cairo University | Education | 94.74% | 99.38% | 99.86% | 4763 ms |
 
 ## Recent incidents
 
 | Site | Started (UTC) | Resolved (UTC) | Cause |
 |---|---|---|---|
+| Cairo University | 2026-12-18T17:19:23Z | ongoing | Connect Timeout Error (attempted address: cu.edu.eg:443, timeout: 10000ms) |
 | Digital Egypt | 2026-12-17T14:51:22Z | ongoing | Connect Timeout Error (attempted address: digital.gov.eg:443, timeout: 10000ms) |
 | National Bank of Egypt | 2026-12-16T21:28:42Z | 2026-12-16T22:22:50Z | Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms) |
 | National Bank of Egypt | 2026-12-16T16:22:03Z | 2026-12-16T17:18:03Z | Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms) |
@@ -45,4 +46,3 @@ _Last check: 2026-12-18T16:04:08Z_
 | National Bank of Egypt | 2026-12-13T15:54:01Z | 2026-12-13T16:28:11Z | Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms) |
 | Fawry | 2026-12-13T11:46:51Z | 2026-12-13T12:23:11Z | Connect Timeout Error (attempted address: fawry.com:443, timeout: 10000ms) |
 | National Bank of Egypt | 2026-12-13T11:46:51Z | 2026-12-13T12:23:11Z | Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms) |
-| Egyptian Tax Authority | 2026-12-13T08:23:45Z | 2026-12-13T09:01:33Z | Connection reset |
