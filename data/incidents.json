@@ -1,8 +1,14 @@
 [
   {
+    "site": "nbe",
+    "startedAt": "2026-12-19T00:47:17Z",
+    "resolvedAt": null,
+    "cause": "Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms)"
+  },
+  {
     "site": "cairo-university",
     "startedAt": "2026-12-18T17:19:23Z",
-    "resolvedAt": null,
+    "resolvedAt": "2026-12-19T00:47:17Z",
     "cause": "Connect Timeout Error (attempted address: cu.edu.eg:443, timeout: 10000ms)"
   },
   {
