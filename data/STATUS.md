@@ -4,27 +4,27 @@ Checked 20–30 times a day by [`collect.yml`](../.github/workflows/collect.yml)
 (exponential-backoff retries before a site counts as down). **Up** = the server answered with a status below 500
 within 15 s. Probes run from GitHub Actions runners (outside Egypt), so sites that block foreign traffic aren't listed.
 
-_Last check: 2026-12-20T22:52:22Z_
+_Last check: 2026-12-21T00:48:32Z_
 
 |  | Site | Category | Today | 7 days | 30 days | p95 (7d) |
 |---|---|---|---|---|---|---|
-| 🟢 | Central Bank of Egypt | Banks | 100% | 100% | 100% | 808 ms |
-| 🟢 | National Bank of Egypt | Banks | 96.43% | 93.61% | 97.23% | 1693 ms |
-| 🟢 | Banque Misr | Banks | 100% | 100% | 99.03% | 2822 ms |
-| 🟢 | CIB | Banks | 100% | 100% | 100% | 3380 ms |
-| 🟢 | Fawry | Payments | 100% | 100% | 99.03% | 3427 ms |
-| 🔴 | Digital Egypt | Government | 0.00% | 1.16% | 0.83% | 2804 ms |
-| 🟢 | Egyptian Tax Authority | Government | 100% | 99.42% | 99.03% | 2731 ms |
-| 🟢 | CAPMAS | Government | 100% | 100% | 92.51% | 3223 ms |
-| 🟢 | Vodafone Egypt | Telecom | 100% | 99.42% | 99.58% | 3041 ms |
-| 🟢 | Orange Egypt | Telecom | 100% | 100% | 100% | 3775 ms |
-| 🟢 | e& Egypt | Telecom | 100% | 100% | 100% | 3371 ms |
-| 🟢 | WE (Telecom Egypt) | Telecom | 100% | 100% | 100% | 5819 ms |
-| 🟢 | EgyptAir | Travel | 100% | 100% | 99.86% | 3182 ms |
-| 🟢 | Al-Ahram | News | 100% | 100% | 100% | 3095 ms |
-| 🟢 | Youm7 | News | 100% | 100% | 100% | 3524 ms |
-| 🟢 | Masrawy | News | 100% | 100% | 100% | 3287 ms |
-| 🟢 | Cairo University | Education | 100% | 95.93% | 99.03% | 4504 ms |
+| 🟢 | Central Bank of Egypt | Banks | 100% | 100% | 100% | 747 ms |
+| 🟢 | National Bank of Egypt | Banks | 100% | 92.36% | 97.14% | 1799 ms |
+| 🟢 | Banque Misr | Banks | 100% | 100% | 99.57% | 2822 ms |
+| 🟢 | CIB | Banks | 100% | 100% | 100% | 3360 ms |
+| 🟢 | Fawry | Payments | 100% | 100% | 99.14% | 3379 ms |
+| 🔴 | Digital Egypt | Government | 0.00% | 1.39% | 0.86% | 2804 ms |
+| 🟢 | Egyptian Tax Authority | Government | 100% | 99.31% | 99.00% | 2731 ms |
+| 🟢 | CAPMAS | Government | 100% | 100% | 92.28% | 3692 ms |
+| 🟢 | Vodafone Egypt | Telecom | 100% | 99.31% | 99.57% | 2936 ms |
+| 🟢 | Orange Egypt | Telecom | 100% | 100% | 100% | 3777 ms |
+| 🟢 | e& Egypt | Telecom | 100% | 100% | 100% | 3300 ms |
+| 🟢 | WE (Telecom Egypt) | Telecom | 100% | 100% | 100% | 5812 ms |
+| 🟢 | EgyptAir | Travel | 100% | 100% | 99.86% | 3139 ms |
+| 🟢 | Al-Ahram | News | 100% | 100% | 100% | 3069 ms |
+| 🟢 | Youm7 | News | 100% | 100% | 100% | 3404 ms |
+| 🟢 | Masrawy | News | 100% | 100% | 100% | 3246 ms |
+| 🟢 | Cairo University | Education | 100% | 95.14% | 99.00% | 4294 ms |
 
 ## Recent incidents
 
