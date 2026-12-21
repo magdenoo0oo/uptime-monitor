@@ -1,5 +1,11 @@
 [
   {
+    "site": "eta",
+    "startedAt": "2026-12-21T03:35:19Z",
+    "resolvedAt": null,
+    "cause": "Connect Timeout Error (attempted address: www.eta.gov.eg:443, timeout: 10000ms)"
+  },
+  {
     "site": "nbe",
     "startedAt": "2026-12-20T07:17:40Z",
     "resolvedAt": "2026-12-20T07:53:18Z",
