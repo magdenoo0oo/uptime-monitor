@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T21:20:49Z",
+  "checkedAt": "2026-12-22T22:45:52Z",
   "sites": [
     {
       "id": "cbe",
@@ -8,8 +8,8 @@
       "url": "https://www.cbe.org.eg/",
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
-      "statusCode": 403,
-      "responseTimeMs": 290,
+      "statusCode": 200,
+      "responseTimeMs": 498,
       "error": null,
       "attempts": 1
     },
@@ -18,12 +18,12 @@
       "name": "National Bank of Egypt",
       "category": "Banks",
       "url": "https://www.nbe.com.eg/",
-      "status": "down",
-      "since": "2026-12-22T21:20:49Z",
-      "statusCode": null,
-      "responseTimeMs": null,
-      "error": "Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms)",
-      "attempts": 3
+      "status": "up",
+      "since": "2026-12-22T22:45:52Z",
+      "statusCode": 302,
+      "responseTimeMs": 995,
+      "error": null,
+      "attempts": 1
     },
     {
       "id": "banque-misr",
@@ -33,7 +33,7 @@
       "status": "up",
       "since": "2026-12-02T12:59:11Z",
       "statusCode": 200,
-      "responseTimeMs": 2338,
+      "responseTimeMs": 2102,
       "error": null,
       "attempts": 1
     },
@@ -45,7 +45,7 @@
       "status": "up",
       "since": "2026-11-19T18:23:55Z",
       "statusCode": 200,
-      "responseTimeMs": 498,
+      "responseTimeMs": 2645,
       "error": null,
       "attempts": 1
     },
@@ -56,8 +56,8 @@
       "url": "https://fawry.com/",
       "status": "up",
       "since": "2026-12-13T12:23:11Z",
-      "statusCode": 200,
-      "responseTimeMs": 1444,
+      "statusCode": 301,
+      "responseTimeMs": 2367,
       "error": null,
       "attempts": 1
     },
@@ -81,7 +81,7 @@
       "status": "up",
       "since": "2026-12-21T04:46:34Z",
       "statusCode": 301,
-      "responseTimeMs": 2404,
+      "responseTimeMs": 2040,
       "error": null,
       "attempts": 1
     },
@@ -93,7 +93,7 @@
       "status": "up",
       "since": "2026-12-05T13:49:48Z",
       "statusCode": 200,
-      "responseTimeMs": 2227,
+      "responseTimeMs": 2517,
       "error": null,
       "attempts": 1
     },
@@ -105,7 +105,7 @@
       "status": "up",
       "since": "2026-12-16T10:23:39Z",
       "statusCode": 302,
-      "responseTimeMs": 2492,
+      "responseTimeMs": 2380,
       "error": null,
       "attempts": 1
     },
@@ -117,7 +117,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 301,
-      "responseTimeMs": 2362,
+      "responseTimeMs": 2432,
       "error": null,
       "attempts": 1
     },
@@ -129,7 +129,7 @@
       "status": "up",
       "since": "2026-11-18T18:52:45Z",
       "statusCode": 301,
-      "responseTimeMs": 2357,
+      "responseTimeMs": 3053,
       "error": null,
       "attempts": 1
     },
@@ -141,7 +141,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 2884,
+      "responseTimeMs": 3146,
       "error": null,
       "attempts": 1
     },
@@ -153,7 +153,7 @@
       "status": "up",
       "since": "2026-12-12T12:45:00Z",
       "statusCode": 302,
-      "responseTimeMs": 2189,
+      "responseTimeMs": 2795,
       "error": null,
       "attempts": 1
     },
@@ -165,7 +165,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 403,
-      "responseTimeMs": 1727,
+      "responseTimeMs": 2521,
       "error": null,
       "attempts": 1
     },
@@ -177,7 +177,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 1954,
+      "responseTimeMs": 2586,
       "error": null,
       "attempts": 1
     },
@@ -189,7 +189,7 @@
       "status": "up",
       "since": "2026-11-18T18:42:01Z",
       "statusCode": 200,
-      "responseTimeMs": 1908,
+      "responseTimeMs": 2622,
       "error": null,
       "attempts": 1
     },
@@ -201,7 +201,7 @@
       "status": "up",
       "since": "2026-12-19T00:47:17Z",
       "statusCode": 200,
-      "responseTimeMs": 2679,
+      "responseTimeMs": 3705,
       "error": null,
       "attempts": 1
     }
