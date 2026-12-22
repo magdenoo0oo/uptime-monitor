@@ -4,19 +4,19 @@ Checked 20–30 times a day by [`collect.yml`](../.github/workflows/collect.yml)
 (exponential-backoff retries before a site counts as down). **Up** = the server answered with a status below 500
 within 15 s. Probes run from GitHub Actions runners (outside Egypt), so sites that block foreign traffic aren't listed.
 
-_Last check: 2026-12-22T19:15:11Z_
+_Last check: 2026-12-22T20:10:21Z_
 
 |  | Site | Category | Today | 7 days | 30 days | p95 (7d) |
 |---|---|---|---|---|---|---|
 | 🟢 | Central Bank of Egypt | Banks | 100% | 100% | 100% | 787 ms |
-| 🟢 | National Bank of Egypt | Banks | 100% | 94.44% | 97.22% | 1662 ms |
-| 🟢 | Banque Misr | Banks | 100% | 100% | 99.72% | 2772 ms |
+| 🟢 | National Bank of Egypt | Banks | 100% | 94.48% | 97.23% | 1662 ms |
+| 🟢 | Banque Misr | Banks | 100% | 100% | 99.72% | 2773 ms |
 | 🟢 | CIB | Banks | 100% | 100% | 100% | 3179 ms |
 | 🟢 | Fawry | Payments | 100% | 100% | 99.17% | 3430 ms |
-| 🔴 | Digital Egypt | Government | 0.00% | 1.24% | 0.83% | 2804 ms |
-| 🟢 | Egyptian Tax Authority | Government | 100% | 99.38% | 99.58% | 2670 ms |
-| 🟢 | CAPMAS | Government | 100% | 100% | 92.50% | 3732 ms |
-| 🟢 | Vodafone Egypt | Telecom | 100% | 99.38% | 99.58% | 2936 ms |
+| 🔴 | Digital Egypt | Government | 0.00% | 1.23% | 0.83% | 2804 ms |
+| 🟢 | Egyptian Tax Authority | Government | 100% | 99.39% | 99.58% | 2670 ms |
+| 🟢 | CAPMAS | Government | 100% | 100% | 92.51% | 3732 ms |
+| 🟢 | Vodafone Egypt | Telecom | 100% | 99.39% | 99.58% | 2936 ms |
 | 🟢 | Orange Egypt | Telecom | 100% | 100% | 100% | 3676 ms |
 | 🟢 | e& Egypt | Telecom | 100% | 100% | 100% | 3300 ms |
 | 🟢 | WE (Telecom Egypt) | Telecom | 100% | 100% | 100% | 5819 ms |
@@ -24,7 +24,7 @@ _Last check: 2026-12-22T19:15:11Z_
 | 🟢 | Al-Ahram | News | 100% | 100% | 100% | 3106 ms |
 | 🟢 | Youm7 | News | 100% | 100% | 100% | 3862 ms |
 | 🟢 | Masrawy | News | 100% | 100% | 100% | 3287 ms |
-| 🟢 | Cairo University | Education | 100% | 95.68% | 99.03% | 5316 ms |
+| 🟢 | Cairo University | Education | 100% | 95.71% | 99.03% | 5316 ms |
 
 ## Recent incidents
 
