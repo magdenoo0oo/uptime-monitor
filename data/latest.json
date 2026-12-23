@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T13:09:02Z",
+  "checkedAt": "2026-12-23T14:01:49Z",
   "sites": [
     {
       "id": "cbe",
@@ -9,7 +9,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 430,
+      "responseTimeMs": 419,
       "error": null,
       "attempts": 1
     },
@@ -18,11 +18,11 @@
       "name": "National Bank of Egypt",
       "category": "Banks",
       "url": "https://www.nbe.com.eg/",
-      "status": "down",
-      "since": "2026-12-23T10:09:55Z",
-      "statusCode": null,
-      "responseTimeMs": null,
-      "error": "Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms)",
+      "status": "up",
+      "since": "2026-12-23T14:01:49Z",
+      "statusCode": 302,
+      "responseTimeMs": 875,
+      "error": null,
       "attempts": 1
     },
     {
@@ -33,7 +33,7 @@
       "status": "up",
       "since": "2026-12-02T12:59:11Z",
       "statusCode": 200,
-      "responseTimeMs": 1685,
+      "responseTimeMs": 2007,
       "error": null,
       "attempts": 1
     },
@@ -45,7 +45,7 @@
       "status": "up",
       "since": "2026-11-19T18:23:55Z",
       "statusCode": 200,
-      "responseTimeMs": 2272,
+      "responseTimeMs": 2285,
       "error": null,
       "attempts": 1
     },
@@ -57,7 +57,7 @@
       "status": "up",
       "since": "2026-12-13T12:23:11Z",
       "statusCode": 301,
-      "responseTimeMs": 1910,
+      "responseTimeMs": 1938,
       "error": null,
       "attempts": 1
     },
@@ -81,7 +81,7 @@
       "status": "up",
       "since": "2026-12-21T04:46:34Z",
       "statusCode": 301,
-      "responseTimeMs": 1585,
+      "responseTimeMs": 1707,
       "error": null,
       "attempts": 1
     },
@@ -93,7 +93,7 @@
       "status": "up",
       "since": "2026-12-05T13:49:48Z",
       "statusCode": 200,
-      "responseTimeMs": 1966,
+      "responseTimeMs": 2334,
       "error": null,
       "attempts": 1
     },
@@ -105,7 +105,7 @@
       "status": "up",
       "since": "2026-12-16T10:23:39Z",
       "statusCode": 302,
-      "responseTimeMs": 2010,
+      "responseTimeMs": 1993,
       "error": null,
       "attempts": 1
     },
@@ -117,7 +117,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 301,
-      "responseTimeMs": 2045,
+      "responseTimeMs": 2147,
       "error": null,
       "attempts": 1
     },
@@ -129,7 +129,7 @@
       "status": "up",
       "since": "2026-11-18T18:52:45Z",
       "statusCode": 301,
-      "responseTimeMs": 2378,
+      "responseTimeMs": 2639,
       "error": null,
       "attempts": 1
     },
@@ -141,7 +141,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 2417,
+      "responseTimeMs": 5340,
       "error": null,
       "attempts": 1
     },
@@ -153,7 +153,7 @@
       "status": "up",
       "since": "2026-12-12T12:45:00Z",
       "statusCode": 302,
-      "responseTimeMs": 1911,
+      "responseTimeMs": 2372,
       "error": null,
       "attempts": 1
     },
@@ -165,7 +165,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 403,
-      "responseTimeMs": 2252,
+      "responseTimeMs": 2326,
       "error": null,
       "attempts": 1
     },
@@ -177,7 +177,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 2037,
+      "responseTimeMs": 2490,
       "error": null,
       "attempts": 1
     },
@@ -189,7 +189,7 @@
       "status": "up",
       "since": "2026-11-18T18:42:01Z",
       "statusCode": 200,
-      "responseTimeMs": 1934,
+      "responseTimeMs": 2502,
       "error": null,
       "attempts": 1
     },
@@ -201,7 +201,7 @@
       "status": "up",
       "since": "2026-12-19T00:47:17Z",
       "statusCode": 200,
-      "responseTimeMs": 2713,
+      "responseTimeMs": 3083,
       "error": null,
       "attempts": 1
     }
