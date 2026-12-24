@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T00:52:08Z",
+  "generatedAt": "2026-12-24T01:48:50Z",
   "sites": [
     {
       "id": "cbe",
@@ -8,21 +8,21 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "today": {
-        "checks": 1,
+        "checks": 2,
         "uptimePercent": 100,
-        "avgMs": 200,
-        "p95Ms": 200
+        "avgMs": 267,
+        "p95Ms": 333
       },
       "7d": {
-        "checks": 153,
+        "checks": 154,
         "uptimePercent": 100,
-        "avgMs": 493,
+        "avgMs": 491,
         "p95Ms": 767
       },
       "30d": {
-        "checks": 714,
+        "checks": 715,
         "uptimePercent": 100,
-        "avgMs": 493,
+        "avgMs": 492,
         "p95Ms": 781
       }
     },
@@ -33,21 +33,21 @@
       "status": "up",
       "since": "2026-12-23T14:01:49Z",
       "today": {
-        "checks": 1,
+        "checks": 2,
         "uptimePercent": 100,
-        "avgMs": 823,
+        "avgMs": 771,
         "p95Ms": 823
       },
       "7d": {
-        "checks": 153,
-        "uptimePercent": 94.118,
-        "avgMs": 1087,
+        "checks": 154,
+        "uptimePercent": 94.156,
+        "avgMs": 1084,
         "p95Ms": 1625
       },
       "30d": {
-        "checks": 714,
-        "uptimePercent": 96.359,
-        "avgMs": 1042,
+        "checks": 715,
+        "uptimePercent": 96.364,
+        "avgMs": 1041,
         "p95Ms": 1480
       }
     },
@@ -58,19 +58,19 @@
       "status": "up",
       "since": "2026-12-02T12:59:11Z",
       "today": {
-        "checks": 1,
+        "checks": 2,
         "uptimePercent": 100,
-        "avgMs": 1991,
+        "avgMs": 1855,
         "p95Ms": 1991
       },
       "7d": {
-        "checks": 153,
+        "checks": 154,
         "uptimePercent": 100,
-        "avgMs": 2030,
+        "avgMs": 2028,
         "p95Ms": 2750
       },
       "30d": {
-        "checks": 714,
+        "checks": 715,
         "uptimePercent": 99.72,
         "avgMs": 2054,
         "p95Ms": 2908
@@ -83,21 +83,21 @@
       "status": "up",
       "since": "2026-11-19T18:23:55Z",
       "today": {
-        "checks": 1,
+        "checks": 2,
         "uptimePercent": 100,
-        "avgMs": 280,
-        "p95Ms": 280
+        "avgMs": 351,
+        "p95Ms": 421
       },
       "7d": {
-        "checks": 153,
+        "checks": 154,
         "uptimePercent": 100,
-        "avgMs": 2025,
+        "avgMs": 2015,
         "p95Ms": 3142
       },
       "30d": {
-        "checks": 714,
+        "checks": 715,
         "uptimePercent": 100,
-        "avgMs": 1780,
+        "avgMs": 1778,
         "p95Ms": 3439
       }
     },
@@ -108,21 +108,21 @@
       "status": "up",
       "since": "2026-12-13T12:23:11Z",
       "today": {
-        "checks": 1,
+        "checks": 2,
         "uptimePercent": 100,
-        "avgMs": 756,
-        "p95Ms": 756
+        "avgMs": 849,
+        "p95Ms": 942
       },
       "7d": {
-        "checks": 153,
+        "checks": 154,
         "uptimePercent": 100,
-        "avgMs": 2131,
+        "avgMs": 2123,
         "p95Ms": 3542
       },
       "30d": {
-        "checks": 714,
-        "uptimePercent": 99.44,
-        "avgMs": 2273,
+        "checks": 715,
+        "uptimePercent": 99.441,
+        "avgMs": 2271,
         "p95Ms": 3816
       }
     },
@@ -133,20 +133,20 @@
       "status": "down",
       "since": "2026-12-17T14:51:22Z",
       "today": {
-        "checks": 1,
+        "checks": 2,
         "uptimePercent": 0,
         "avgMs": null,
         "p95Ms": null
       },
       "7d": {
-        "checks": 153,
+        "checks": 154,
         "uptimePercent": 0,
         "avgMs": null,
         "p95Ms": null
       },
       "30d": {
-        "checks": 714,
-        "uptimePercent": 0.84,
+        "checks": 715,
+        "uptimePercent": 0.839,
         "avgMs": 1834,
         "p95Ms": 2804
       }
@@ -158,21 +158,21 @@
       "status": "up",
       "since": "2026-12-21T04:46:34Z",
       "today": {
-        "checks": 1,
+        "checks": 2,
         "uptimePercent": 100,
-        "avgMs": 1413,
-        "p95Ms": 1413
+        "avgMs": 1444,
+        "p95Ms": 1475
       },
       "7d": {
-        "checks": 153,
-        "uptimePercent": 99.346,
-        "avgMs": 1893,
+        "checks": 154,
+        "uptimePercent": 99.351,
+        "avgMs": 1891,
         "p95Ms": 2609
       },
       "30d": {
-        "checks": 714,
+        "checks": 715,
         "uptimePercent": 99.58,
-        "avgMs": 1953,
+        "avgMs": 1952,
         "p95Ms": 2694
       }
     },
@@ -183,21 +183,21 @@
       "status": "up",
       "since": "2026-12-05T13:49:48Z",
       "today": {
-        "checks": 1,
+        "checks": 2,
         "uptimePercent": 100,
-        "avgMs": 1536,
-        "p95Ms": 1536
+        "avgMs": 1551,
+        "p95Ms": 1565
       },
       "7d": {
-        "checks": 153,
+        "checks": 154,
         "uptimePercent": 100,
-        "avgMs": 2439,
+        "avgMs": 2434,
         "p95Ms": 3727
       },
       "30d": {
-        "checks": 714,
-        "uptimePercent": 92.437,
-        "avgMs": 2335,
+        "checks": 715,
+        "uptimePercent": 92.448,
+        "avgMs": 2334,
         "p95Ms": 3190
       }
     },
@@ -208,21 +208,21 @@
       "status": "up",
       "since": "2026-12-16T10:23:39Z",
       "today": {
-        "checks": 1,
+        "checks": 2,
         "uptimePercent": 100,
-        "avgMs": 1586,
+        "avgMs": 1499,
         "p95Ms": 1586
       },
       "7d": {
-        "checks": 153,
+        "checks": 154,
         "uptimePercent": 100,
-        "avgMs": 2243,
+        "avgMs": 2238,
         "p95Ms": 2897
       },
       "30d": {
-        "checks": 714,
+        "checks": 715,
         "uptimePercent": 99.72,
-        "avgMs": 2229,
+        "avgMs": 2228,
         "p95Ms": 3041
       }
     },
@@ -233,21 +233,21 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "today": {
-        "checks": 1,
+        "checks": 2,
         "uptimePercent": 100,
-        "avgMs": 1444,
+        "avgMs": 1408,
         "p95Ms": 1444
       },
       "7d": {
-        "checks": 153,
+        "checks": 154,
         "uptimePercent": 100,
-        "avgMs": 2369,
+        "avgMs": 2363,
         "p95Ms": 3115
       },
       "30d": {
-        "checks": 714,
+        "checks": 715,
         "uptimePercent": 100,
-        "avgMs": 2322,
+        "avgMs": 2321,
         "p95Ms": 3365
       }
     },
@@ -258,21 +258,21 @@
       "status": "up",
       "since": "2026-11-18T18:52:45Z",
       "today": {
-        "checks": 1,
+        "checks": 2,
         "uptimePercent": 100,
-        "avgMs": 1745,
+        "avgMs": 1692,
         "p95Ms": 1745
       },
       "7d": {
-        "checks": 153,
+        "checks": 154,
         "uptimePercent": 100,
-        "avgMs": 2568,
+        "avgMs": 2562,
         "p95Ms": 3217
       },
       "30d": {
-        "checks": 714,
+        "checks": 715,
         "uptimePercent": 100,
-        "avgMs": 2494,
+        "avgMs": 2493,
         "p95Ms": 3345
       }
     },
@@ -283,21 +283,21 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "today": {
-        "checks": 1,
+        "checks": 2,
         "uptimePercent": 100,
-        "avgMs": 2004,
+        "avgMs": 1987,
         "p95Ms": 2004
       },
       "7d": {
-        "checks": 153,
+        "checks": 154,
         "uptimePercent": 100,
-        "avgMs": 3996,
+        "avgMs": 3982,
         "p95Ms": 5819
       },
       "30d": {
-        "checks": 714,
+        "checks": 715,
         "uptimePercent": 100,
-        "avgMs": 3626,
+        "avgMs": 3623,
         "p95Ms": 5809
       }
     },
@@ -308,21 +308,21 @@
       "status": "up",
       "since": "2026-12-12T12:45:00Z",
       "today": {
-        "checks": 1,
+        "checks": 2,
         "uptimePercent": 100,
-        "avgMs": 1413,
+        "avgMs": 1403,
         "p95Ms": 1413
       },
       "7d": {
-        "checks": 153,
+        "checks": 154,
         "uptimePercent": 100,
-        "avgMs": 2415,
+        "avgMs": 2409,
         "p95Ms": 3266
       },
       "30d": {
-        "checks": 714,
+        "checks": 715,
         "uptimePercent": 99.86,
-        "avgMs": 2341,
+        "avgMs": 2340,
         "p95Ms": 3448
       }
     },
@@ -333,21 +333,21 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "today": {
-        "checks": 1,
+        "checks": 2,
         "uptimePercent": 100,
-        "avgMs": 1265,
+        "avgMs": 1232,
         "p95Ms": 1265
       },
       "7d": {
-        "checks": 153,
+        "checks": 154,
         "uptimePercent": 100,
-        "avgMs": 2175,
+        "avgMs": 2169,
         "p95Ms": 2948
       },
       "30d": {
-        "checks": 714,
+        "checks": 715,
         "uptimePercent": 100,
-        "avgMs": 2062,
+        "avgMs": 2061,
         "p95Ms": 3139
       }
     },
@@ -358,21 +358,21 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "today": {
-        "checks": 1,
+        "checks": 2,
         "uptimePercent": 100,
-        "avgMs": 1368,
+        "avgMs": 1336,
         "p95Ms": 1368
       },
       "7d": {
-        "checks": 153,
+        "checks": 154,
         "uptimePercent": 100,
-        "avgMs": 2466,
+        "avgMs": 2459,
         "p95Ms": 3485
       },
       "30d": {
-        "checks": 714,
+        "checks": 715,
         "uptimePercent": 100,
-        "avgMs": 2360,
+        "avgMs": 2359,
         "p95Ms": 3748
       }
     },
@@ -383,21 +383,21 @@
       "status": "up",
       "since": "2026-11-18T18:42:01Z",
       "today": {
-        "checks": 1,
+        "checks": 2,
         "uptimePercent": 100,
-        "avgMs": 1279,
+        "avgMs": 1247,
         "p95Ms": 1279
       },
       "7d": {
-        "checks": 153,
+        "checks": 154,
         "uptimePercent": 100,
-        "avgMs": 2346,
+        "avgMs": 2338,
         "p95Ms": 3135
       },
       "30d": {
-        "checks": 714,
+        "checks": 715,
         "uptimePercent": 100,
-        "avgMs": 2237,
+        "avgMs": 2235,
         "p95Ms": 3455
       }
     },
@@ -408,21 +408,21 @@
       "status": "up",
       "since": "2026-12-19T00:47:17Z",
       "today": {
-        "checks": 1,
+        "checks": 2,
         "uptimePercent": 100,
-        "avgMs": 1907,
+        "avgMs": 1871,
         "p95Ms": 1907
       },
       "7d": {
-        "checks": 153,
-        "uptimePercent": 95.425,
-        "avgMs": 3285,
+        "checks": 154,
+        "uptimePercent": 95.455,
+        "avgMs": 3275,
         "p95Ms": 5343
       },
       "30d": {
-        "checks": 714,
-        "uptimePercent": 99.02,
-        "avgMs": 3224,
+        "checks": 715,
+        "uptimePercent": 99.021,
+        "avgMs": 3222,
         "p95Ms": 5426
       }
     }
