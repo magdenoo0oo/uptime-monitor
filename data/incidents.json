@@ -1,5 +1,11 @@
 [
   {
+    "site": "nbe",
+    "startedAt": "2026-12-27T09:37:15Z",
+    "resolvedAt": null,
+    "cause": "Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms)"
+  },
+  {
     "site": "capmas",
     "startedAt": "2026-12-25T08:23:41Z",
     "resolvedAt": "2026-12-25T21:26:32Z",
