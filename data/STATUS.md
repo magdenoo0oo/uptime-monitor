@@ -4,18 +4,18 @@ Checked 20–30 times a day by [`collect.yml`](../.github/workflows/collect.yml)
 (exponential-backoff retries before a site counts as down). **Up** = the server answered with a status below 500
 within 15 s. Probes run from GitHub Actions runners (outside Egypt), so sites that block foreign traffic aren't listed.
 
-_Last check: 2026-12-27T09:37:15Z_
+_Last check: 2026-12-27T10:45:34Z_
 
 |  | Site | Category | Today | 7 days | 30 days | p95 (7d) |
 |---|---|---|---|---|---|---|
 | 🟢 | Central Bank of Egypt | Banks | 100% | 100% | 100% | 795 ms |
-| 🔴 | National Bank of Egypt | Banks | 90.91% | 95.09% | 96.14% | 10045 ms |
+| 🟢 | National Bank of Egypt | Banks | 91.67% | 95.12% | 96.15% | 10045 ms |
 | 🟢 | Banque Misr | Banks | 100% | 100% | 99.72% | 2750 ms |
 | 🟢 | CIB | Banks | 100% | 100% | 100% | 3051 ms |
-| 🟢 | Fawry | Payments | 100% | 100% | 99.45% | 3340 ms |
+| 🟢 | Fawry | Payments | 100% | 100% | 99.45% | 3420 ms |
 | 🔴 | Digital Egypt | Government | 0.00% | 0.00% | 0.69% | — |
 | 🟢 | Egyptian Tax Authority | Government | 100% | 99.39% | 99.59% | 2609 ms |
-| 🟢 | CAPMAS | Government | 100% | 90.18% | 90.36% | 2959 ms |
+| 🟢 | CAPMAS | Government | 100% | 90.24% | 90.37% | 2959 ms |
 | 🟢 | Vodafone Egypt | Telecom | 100% | 100% | 99.86% | 2936 ms |
 | 🟢 | Orange Egypt | Telecom | 100% | 100% | 100% | 2757 ms |
 | 🟢 | e& Egypt | Telecom | 100% | 100% | 100% | 3303 ms |
@@ -30,7 +30,7 @@ _Last check: 2026-12-27T09:37:15Z_
 
 | Site | Started (UTC) | Resolved (UTC) | Cause |
 |---|---|---|---|
-| National Bank of Egypt | 2026-12-27T09:37:15Z | ongoing | Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms) |
+| National Bank of Egypt | 2026-12-27T09:37:15Z | 2026-12-27T10:45:34Z | Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms) |
 | CAPMAS | 2026-12-25T08:23:41Z | 2026-12-25T21:26:32Z | Connect Timeout Error (attempted address: www.capmas.gov.eg:443, timeout: 10000ms) |
 | National Bank of Egypt | 2026-12-24T04:16:53Z | 2026-12-24T04:50:58Z | Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms) |
 | National Bank of Egypt | 2026-12-23T10:09:55Z | 2026-12-23T14:01:49Z | Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms) |
