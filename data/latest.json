@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T16:25:44Z",
+  "checkedAt": "2026-12-29T17:19:44Z",
   "sites": [
     {
       "id": "cbe",
@@ -9,7 +9,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 513,
+      "responseTimeMs": 202,
       "error": null,
       "attempts": 1
     },
@@ -33,7 +33,7 @@
       "status": "up",
       "since": "2026-12-02T12:59:11Z",
       "statusCode": 200,
-      "responseTimeMs": 1667,
+      "responseTimeMs": 1427,
       "error": null,
       "attempts": 1
     },
@@ -44,8 +44,8 @@
       "url": "https://www.cibeg.com/",
       "status": "up",
       "since": "2026-11-19T18:23:55Z",
-      "statusCode": 403,
-      "responseTimeMs": 731,
+      "statusCode": 200,
+      "responseTimeMs": 296,
       "error": null,
       "attempts": 1
     },
@@ -56,8 +56,8 @@
       "url": "https://fawry.com/",
       "status": "up",
       "since": "2026-12-13T12:23:11Z",
-      "statusCode": 301,
-      "responseTimeMs": 2784,
+      "statusCode": 200,
+      "responseTimeMs": 818,
       "error": null,
       "attempts": 1
     },
@@ -81,7 +81,7 @@
       "status": "up",
       "since": "2026-12-29T10:49:51Z",
       "statusCode": 301,
-      "responseTimeMs": 1568,
+      "responseTimeMs": 1354,
       "error": null,
       "attempts": 1
     },
@@ -93,7 +93,7 @@
       "status": "up",
       "since": "2026-12-29T14:36:50Z",
       "statusCode": 200,
-      "responseTimeMs": 2177,
+      "responseTimeMs": 1229,
       "error": null,
       "attempts": 1
     },
@@ -105,7 +105,7 @@
       "status": "up",
       "since": "2026-12-16T10:23:39Z",
       "statusCode": 302,
-      "responseTimeMs": 2057,
+      "responseTimeMs": 1270,
       "error": null,
       "attempts": 1
     },
@@ -117,7 +117,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 301,
-      "responseTimeMs": 2282,
+      "responseTimeMs": 1159,
       "error": null,
       "attempts": 1
     },
@@ -141,7 +141,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 4519,
+      "responseTimeMs": 1689,
       "error": null,
       "attempts": 1
     },
@@ -153,7 +153,7 @@
       "status": "up",
       "since": "2026-12-12T12:45:00Z",
       "statusCode": 302,
-      "responseTimeMs": 2820,
+      "responseTimeMs": 1045,
       "error": null,
       "attempts": 1
     },
@@ -165,7 +165,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 403,
-      "responseTimeMs": 2421,
+      "responseTimeMs": 919,
       "error": null,
       "attempts": 1
     },
@@ -177,7 +177,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 2622,
+      "responseTimeMs": 1071,
       "error": null,
       "attempts": 1
     },
@@ -188,8 +188,8 @@
       "url": "https://www.masrawy.com/",
       "status": "up",
       "since": "2026-11-18T18:42:01Z",
-      "statusCode": 200,
-      "responseTimeMs": 2640,
+      "statusCode": 403,
+      "responseTimeMs": 946,
       "error": null,
       "attempts": 1
     },
@@ -201,7 +201,7 @@
       "status": "up",
       "since": "2026-12-19T00:47:17Z",
       "statusCode": 200,
-      "responseTimeMs": 3215,
+      "responseTimeMs": 1563,
       "error": null,
       "attempts": 1
     }
