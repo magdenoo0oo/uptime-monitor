@@ -2,8 +2,8 @@
   "date": "2026-12-29",
   "sites": {
     "cbe": {
-      "checks": 8,
-      "up": 8,
+      "checks": 9,
+      "up": 9,
       "responseTimesMs": [
         663,
         427,
@@ -12,21 +12,22 @@
         452,
         302,
         527,
-        844
+        844,
+        400
       ],
       "errors": {}
     },
     "nbe": {
-      "checks": 8,
+      "checks": 9,
       "up": 0,
       "responseTimesMs": [],
       "errors": {
-        "Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms)": 8
+        "Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms)": 9
       }
     },
     "banque-misr": {
-      "checks": 8,
-      "up": 8,
+      "checks": 9,
+      "up": 9,
       "responseTimesMs": [
         1908,
         1634,
@@ -35,13 +36,14 @@
         1545,
         1973,
         2073,
-        1932
+        1932,
+        1524
       ],
       "errors": {}
     },
     "cib": {
-      "checks": 8,
-      "up": 8,
+      "checks": 9,
+      "up": 9,
       "responseTimesMs": [
         2624,
         2622,
@@ -50,13 +52,14 @@
         2412,
         475,
         2820,
-        2485
+        2485,
+        497
       ],
       "errors": {}
     },
     "fawry": {
-      "checks": 8,
-      "up": 8,
+      "checks": 9,
+      "up": 9,
       "responseTimesMs": [
         2391,
         1937,
@@ -65,21 +68,22 @@
         1674,
         1423,
         2318,
-        4003
+        4003,
+        997
       ],
       "errors": {}
     },
     "digital-egypt": {
-      "checks": 8,
+      "checks": 9,
       "up": 0,
       "responseTimesMs": [],
       "errors": {
-        "Connect Timeout Error (attempted address: digital.gov.eg:443, timeout: 10000ms)": 8
+        "Connect Timeout Error (attempted address: digital.gov.eg:443, timeout: 10000ms)": 9
       }
     },
     "eta": {
-      "checks": 8,
-      "up": 8,
+      "checks": 9,
+      "up": 9,
       "responseTimesMs": [
         1821,
         1635,
@@ -88,13 +92,14 @@
         1525,
         1890,
         1940,
-        2067
+        2067,
+        1612
       ],
       "errors": {}
     },
     "capmas": {
-      "checks": 8,
-      "up": 8,
+      "checks": 9,
+      "up": 9,
       "responseTimesMs": [
         2915,
         2123,
@@ -103,13 +108,14 @@
         1937,
         2191,
         2435,
-        2413
+        2413,
+        1633
       ],
       "errors": {}
     },
     "vodafone": {
-      "checks": 8,
-      "up": 8,
+      "checks": 9,
+      "up": 9,
       "responseTimesMs": [
         2368,
         1950,
@@ -118,13 +124,14 @@
         1870,
         1774,
         2413,
-        2435
+        2435,
+        1519
       ],
       "errors": {}
     },
     "orange": {
-      "checks": 8,
-      "up": 8,
+      "checks": 9,
+      "up": 9,
       "responseTimesMs": [
         2459,
         2046,
@@ -133,13 +140,14 @@
         2019,
         1763,
         2455,
-        2471
+        2471,
+        1485
       ],
       "errors": {}
     },
     "etisalat": {
-      "checks": 8,
-      "up": 8,
+      "checks": 9,
+      "up": 9,
       "responseTimesMs": [
         2872,
         2529,
@@ -148,13 +156,14 @@
         2289,
         1972,
         3136,
-        2909
+        2909,
+        1673
       ],
       "errors": {}
     },
     "we": {
-      "checks": 8,
-      "up": 8,
+      "checks": 9,
+      "up": 9,
       "responseTimesMs": [
         6308,
         4467,
@@ -163,13 +172,14 @@
         4515,
         2480,
         2856,
-        3116
+        3116,
+        1969
       ],
       "errors": {}
     },
     "egyptair": {
-      "checks": 8,
-      "up": 8,
+      "checks": 9,
+      "up": 9,
       "responseTimesMs": [
         2574,
         2283,
@@ -178,13 +188,14 @@
         2033,
         1982,
         2590,
-        2579
+        2579,
+        1369
       ],
       "errors": {}
     },
     "ahram": {
-      "checks": 8,
-      "up": 8,
+      "checks": 9,
+      "up": 9,
       "responseTimesMs": [
         2548,
         2219,
@@ -193,13 +204,14 @@
         2010,
         1397,
         2181,
-        2337
+        2337,
+        1205
       ],
       "errors": {}
     },
     "youm7": {
-      "checks": 8,
-      "up": 8,
+      "checks": 9,
+      "up": 9,
       "responseTimesMs": [
         2874,
         2342,
@@ -208,13 +220,14 @@
         2156,
         1597,
         2580,
-        2515
+        2515,
+        1303
       ],
       "errors": {}
     },
     "masrawy": {
-      "checks": 8,
-      "up": 8,
+      "checks": 9,
+      "up": 9,
       "responseTimesMs": [
         2803,
         2249,
@@ -223,13 +236,14 @@
         2220,
         1643,
         2468,
-        2725
+        2725,
+        1218
       ],
       "errors": {}
     },
     "cairo-university": {
-      "checks": 8,
-      "up": 8,
+      "checks": 9,
+      "up": 9,
       "responseTimesMs": [
         3457,
         2968,
@@ -238,7 +252,8 @@
         2807,
         2389,
         3384,
-        3174
+        3174,
+        1909
       ],
       "errors": {}
     }
