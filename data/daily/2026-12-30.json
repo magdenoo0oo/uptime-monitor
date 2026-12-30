@@ -2,8 +2,8 @@
   "date": "2026-12-30",
   "sites": {
     "cbe": {
-      "checks": 18,
-      "up": 18,
+      "checks": 19,
+      "up": 19,
       "responseTimesMs": [
         725,
         416,
@@ -22,21 +22,22 @@
         535,
         359,
         615,
-        417
+        417,
+        499
       ],
       "errors": {}
     },
     "nbe": {
-      "checks": 18,
+      "checks": 19,
       "up": 0,
       "responseTimesMs": [],
       "errors": {
-        "Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms)": 18
+        "Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms)": 19
       }
     },
     "banque-misr": {
-      "checks": 18,
-      "up": 17,
+      "checks": 19,
+      "up": 18,
       "responseTimesMs": [
         2244,
         1680,
@@ -54,15 +55,16 @@
         1936,
         1425,
         1449,
-        1546
+        1546,
+        2211
       ],
       "errors": {
         "Connect Timeout Error (attempted address: www.banquemisr.com:443, timeout: 10000ms)": 1
       }
     },
     "cib": {
-      "checks": 18,
-      "up": 18,
+      "checks": 19,
+      "up": 19,
       "responseTimesMs": [
         931,
         556,
@@ -81,13 +83,14 @@
         801,
         461,
         743,
-        585
+        585,
+        743
       ],
       "errors": {}
     },
     "fawry": {
-      "checks": 18,
-      "up": 18,
+      "checks": 19,
+      "up": 19,
       "responseTimesMs": [
         1648,
         1790,
@@ -106,21 +109,22 @@
         2066,
         859,
         2047,
-        1670
+        1670,
+        1629
       ],
       "errors": {}
     },
     "digital-egypt": {
-      "checks": 18,
+      "checks": 19,
       "up": 0,
       "responseTimesMs": [],
       "errors": {
-        "Connect Timeout Error (attempted address: digital.gov.eg:443, timeout: 10000ms)": 18
+        "Connect Timeout Error (attempted address: digital.gov.eg:443, timeout: 10000ms)": 19
       }
     },
     "eta": {
-      "checks": 18,
-      "up": 18,
+      "checks": 19,
+      "up": 19,
       "responseTimesMs": [
         2398,
         1709,
@@ -139,13 +143,14 @@
         1801,
         1895,
         1588,
-        1492
+        1492,
+        1987
       ],
       "errors": {}
     },
     "capmas": {
-      "checks": 18,
-      "up": 16,
+      "checks": 19,
+      "up": 17,
       "responseTimesMs": [
         2416,
         2058,
@@ -162,15 +167,16 @@
         2346,
         1450,
         2225,
-        1960
+        1960,
+        2469
       ],
       "errors": {
         "Connect Timeout Error (attempted address: www.capmas.gov.eg:443, timeout: 10000ms)": 2
       }
     },
     "vodafone": {
-      "checks": 18,
-      "up": 18,
+      "checks": 19,
+      "up": 19,
       "responseTimesMs": [
         2643,
         2174,
@@ -189,13 +195,14 @@
         2188,
         1677,
         1903,
-        1479
+        1479,
+        2000
       ],
       "errors": {}
     },
     "orange": {
-      "checks": 18,
-      "up": 18,
+      "checks": 19,
+      "up": 19,
       "responseTimesMs": [
         2361,
         2137,
@@ -214,21 +221,22 @@
         2240,
         1842,
         2299,
-        1973
+        1973,
+        2341
       ],
       "errors": {}
     },
     "etisalat": {
-      "checks": 18,
+      "checks": 19,
       "up": 0,
       "responseTimesMs": [],
       "errors": {
-        "Connect Timeout Error (attempted address: www.etisalat.eg:443, timeout: 10000ms)": 18
+        "Connect Timeout Error (attempted address: www.etisalat.eg:443, timeout: 10000ms)": 19
       }
     },
     "we": {
-      "checks": 18,
-      "up": 18,
+      "checks": 19,
+      "up": 19,
       "responseTimesMs": [
         3262,
         5086,
@@ -247,13 +255,14 @@
         5086,
         2049,
         4559,
-        4086
+        4086,
+        3057
       ],
       "errors": {}
     },
     "egyptair": {
-      "checks": 18,
-      "up": 18,
+      "checks": 19,
+      "up": 19,
       "responseTimesMs": [
         2611,
         2205,
@@ -272,13 +281,14 @@
         2607,
         1521,
         2087,
-        1711
+        1711,
+        2231
       ],
       "errors": {}
     },
     "ahram": {
-      "checks": 18,
-      "up": 18,
+      "checks": 19,
+      "up": 19,
       "responseTimesMs": [
         2139,
         2168,
@@ -297,13 +307,14 @@
         2274,
         1292,
         2070,
-        1676
+        1676,
+        1778
       ],
       "errors": {}
     },
     "youm7": {
-      "checks": 18,
-      "up": 18,
+      "checks": 19,
+      "up": 19,
       "responseTimesMs": [
         2365,
         2323,
@@ -322,13 +333,14 @@
         2632,
         1438,
         6210,
-        1844
+        1844,
+        1998
       ],
       "errors": {}
     },
     "masrawy": {
-      "checks": 18,
-      "up": 18,
+      "checks": 19,
+      "up": 19,
       "responseTimesMs": [
         2333,
         2352,
@@ -347,13 +359,14 @@
         2531,
         1310,
         2346,
-        1847
+        1847,
+        1809
       ],
       "errors": {}
     },
     "cairo-university": {
-      "checks": 18,
-      "up": 18,
+      "checks": 19,
+      "up": 19,
       "responseTimesMs": [
         3091,
         2923,
@@ -372,7 +385,8 @@
         3116,
         1963,
         2965,
-        2465
+        2465,
+        2802
       ],
       "errors": {}
     }
