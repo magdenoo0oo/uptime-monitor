@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T16:53:13Z",
+  "checkedAt": "2027-01-01T18:05:15Z",
   "sites": [
     {
       "id": "cbe",
@@ -9,7 +9,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 783,
+      "responseTimeMs": 473,
       "error": null,
       "attempts": 1
     },
@@ -33,7 +33,7 @@
       "status": "up",
       "since": "2026-12-30T04:09:16Z",
       "statusCode": 200,
-      "responseTimeMs": 1860,
+      "responseTimeMs": 1853,
       "error": null,
       "attempts": 1
     },
@@ -45,7 +45,7 @@
       "status": "up",
       "since": "2026-11-19T18:23:55Z",
       "statusCode": 403,
-      "responseTimeMs": 955,
+      "responseTimeMs": 707,
       "error": null,
       "attempts": 1
     },
@@ -57,7 +57,7 @@
       "status": "up",
       "since": "2026-12-31T15:47:42Z",
       "statusCode": 301,
-      "responseTimeMs": 2367,
+      "responseTimeMs": 3768,
       "error": null,
       "attempts": 1
     },
@@ -81,7 +81,7 @@
       "status": "up",
       "since": "2026-12-29T10:49:51Z",
       "statusCode": 301,
-      "responseTimeMs": 2064,
+      "responseTimeMs": 1716,
       "error": null,
       "attempts": 1
     },
@@ -93,7 +93,7 @@
       "status": "up",
       "since": "2026-12-30T06:56:31Z",
       "statusCode": 200,
-      "responseTimeMs": 2745,
+      "responseTimeMs": 2378,
       "error": null,
       "attempts": 1
     },
@@ -105,7 +105,7 @@
       "status": "up",
       "since": "2026-12-16T10:23:39Z",
       "statusCode": 302,
-      "responseTimeMs": 2247,
+      "responseTimeMs": 2022,
       "error": null,
       "attempts": 1
     },
@@ -117,7 +117,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 301,
-      "responseTimeMs": 3660,
+      "responseTimeMs": 2851,
       "error": null,
       "attempts": 1
     },
@@ -141,7 +141,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 200,
-      "responseTimeMs": 5594,
+      "responseTimeMs": 4547,
       "error": null,
       "attempts": 1
     },
@@ -153,7 +153,7 @@
       "status": "up",
       "since": "2026-12-12T12:45:00Z",
       "statusCode": 302,
-      "responseTimeMs": 2472,
+      "responseTimeMs": 2701,
       "error": null,
       "attempts": 1
     },
@@ -165,7 +165,7 @@
       "status": "up",
       "since": "2026-11-15T22:03:34Z",
       "statusCode": 403,
-      "responseTimeMs": 2500,
+      "responseTimeMs": 2509,
       "error": null,
       "attempts": 1
     },
@@ -177,7 +177,7 @@
       "status": "down",
       "since": "2027-01-01T14:11:50Z",
       "statusCode": 503,
-      "responseTimeMs": 2548,
+      "responseTimeMs": 2578,
       "error": "Unexpected status 503",
       "attempts": 1
     },
@@ -189,7 +189,7 @@
       "status": "up",
       "since": "2026-11-18T18:42:01Z",
       "statusCode": 200,
-      "responseTimeMs": 2617,
+      "responseTimeMs": 2766,
       "error": null,
       "attempts": 1
     },
@@ -201,7 +201,7 @@
       "status": "up",
       "since": "2026-12-19T00:47:17Z",
       "statusCode": 200,
-      "responseTimeMs": 3340,
+      "responseTimeMs": 3400,
       "error": null,
       "attempts": 1
     }
