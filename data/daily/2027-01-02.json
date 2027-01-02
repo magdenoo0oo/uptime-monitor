@@ -2,88 +2,93 @@
   "date": "2027-01-02",
   "sites": {
     "cbe": {
-      "checks": 6,
-      "up": 6,
+      "checks": 7,
+      "up": 7,
       "responseTimesMs": [
         573,
         688,
         293,
         407,
         432,
-        500
+        500,
+        427
       ],
       "errors": {}
     },
     "nbe": {
-      "checks": 6,
+      "checks": 7,
       "up": 0,
       "responseTimesMs": [],
       "errors": {
-        "Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms)": 6
+        "Connect Timeout Error (attempted address: www.nbe.com.eg:443, timeout: 10000ms)": 7
       }
     },
     "banque-misr": {
-      "checks": 6,
-      "up": 6,
+      "checks": 7,
+      "up": 7,
       "responseTimesMs": [
         1961,
         1558,
         2158,
         1645,
         1494,
-        1480
+        1480,
+        1694
       ],
       "errors": {}
     },
     "cib": {
-      "checks": 6,
-      "up": 6,
+      "checks": 7,
+      "up": 7,
       "responseTimesMs": [
         774,
         839,
         539,
         585,
         562,
-        703
+        703,
+        556
       ],
       "errors": {}
     },
     "fawry": {
-      "checks": 6,
-      "up": 6,
+      "checks": 7,
+      "up": 7,
       "responseTimesMs": [
         2126,
         1839,
         1493,
         1821,
         1857,
-        1411
+        1411,
+        2049
       ],
       "errors": {}
     },
     "digital-egypt": {
-      "checks": 6,
+      "checks": 7,
       "up": 0,
       "responseTimesMs": [],
       "errors": {
-        "Connect Timeout Error (attempted address: digital.gov.eg:443, timeout: 10000ms)": 6
+        "Connect Timeout Error (attempted address: digital.gov.eg:443, timeout: 10000ms)": 7
       }
     },
     "eta": {
-      "checks": 6,
-      "up": 6,
+      "checks": 7,
+      "up": 7,
       "responseTimesMs": [
         2203,
         1799,
         2100,
         1730,
         1509,
-        7926
+        7926,
+        1730
       ],
       "errors": {}
     },
     "capmas": {
-      "checks": 6,
+      "checks": 7,
       "up": 6,
       "responseTimesMs": [
         2150,
@@ -93,112 +98,121 @@
         2192,
         1996
       ],
-      "errors": {}
+      "errors": {
+        "Connect Timeout Error (attempted address: www.capmas.gov.eg:443, timeout: 10000ms)": 1
+      }
     },
     "vodafone": {
-      "checks": 6,
-      "up": 6,
+      "checks": 7,
+      "up": 7,
       "responseTimesMs": [
         2189,
         2045,
         1973,
         1990,
         1836,
-        1793
+        1793,
+        1964
       ],
       "errors": {}
     },
     "orange": {
-      "checks": 6,
-      "up": 6,
+      "checks": 7,
+      "up": 7,
       "responseTimesMs": [
         2249,
         2264,
         1993,
         2058,
         1942,
-        1755
+        1755,
+        2272
       ],
       "errors": {}
     },
     "etisalat": {
-      "checks": 6,
+      "checks": 7,
       "up": 0,
       "responseTimesMs": [],
       "errors": {
-        "Connect Timeout Error (attempted address: www.etisalat.eg:443, timeout: 10000ms)": 6
+        "Connect Timeout Error (attempted address: www.etisalat.eg:443, timeout: 10000ms)": 7
       }
     },
     "we": {
-      "checks": 6,
-      "up": 6,
+      "checks": 7,
+      "up": 7,
       "responseTimesMs": [
         5555,
         3930,
         2838,
         4485,
         5190,
-        7382
+        7382,
+        5135
       ],
       "errors": {}
     },
     "egyptair": {
-      "checks": 6,
-      "up": 6,
+      "checks": 7,
+      "up": 7,
       "responseTimesMs": [
         2748,
         2201,
         1896,
         2107,
         2041,
-        1800
+        1800,
+        2172
       ],
       "errors": {}
     },
     "ahram": {
-      "checks": 6,
-      "up": 6,
+      "checks": 7,
+      "up": 7,
       "responseTimesMs": [
         2457,
         2166,
         1438,
         2067,
         2003,
-        1342
+        1342,
+        2105
       ],
       "errors": {}
     },
     "youm7": {
-      "checks": 6,
+      "checks": 7,
       "up": 0,
       "responseTimesMs": [],
       "errors": {
-        "Unexpected status 503": 6
+        "Unexpected status 503": 7
       }
     },
     "masrawy": {
-      "checks": 6,
-      "up": 6,
+      "checks": 7,
+      "up": 7,
       "responseTimesMs": [
         2668,
         2383,
         1483,
         2172,
         2077,
-        1547
+        1547,
+        2281
       ],
       "errors": {}
     },
     "cairo-university": {
-      "checks": 6,
-      "up": 6,
+      "checks": 7,
+      "up": 7,
       "responseTimesMs": [
         3288,
         3001,
         2380,
         2887,
         2768,
-        8971
+        8971,
+        2888
       ],
       "errors": {}
     }
