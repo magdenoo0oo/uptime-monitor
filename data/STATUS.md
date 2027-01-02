@@ -4,25 +4,25 @@ Checked 20–30 times a day by [`collect.yml`](../.github/workflows/collect.yml)
 (exponential-backoff retries before a site counts as down). **Up** = the server answered with a status below 500
 within 15 s. Probes run from GitHub Actions runners (outside Egypt), so sites that block foreign traffic aren't listed.
 
-_Last check: 2027-01-02T10:25:56Z_
+_Last check: 2027-01-02T11:01:17Z_
 
 |  | Site | Category | Today | 7 days | 30 days | p95 (7d) |
 |---|---|---|---|---|---|---|
 | 🟢 | Central Bank of Egypt | Banks | 100% | 100% | 100% | 745 ms |
-| 🔴 | National Bank of Egypt | Banks | 0.00% | 27.33% | 80.36% | 10320 ms |
+| 🔴 | National Bank of Egypt | Banks | 0.00% | 27.16% | 80.25% | 10320 ms |
 | 🟢 | Banque Misr | Banks | 100% | 99.38% | 99.86% | 2342 ms |
 | 🟢 | CIB | Banks | 100% | 100% | 100% | 2806 ms |
-| 🟢 | Fawry | Payments | 100% | 98.76% | 99.32% | 3794 ms |
+| 🟢 | Fawry | Payments | 100% | 98.77% | 99.32% | 3768 ms |
 | 🔴 | Digital Egypt | Government | 0.00% | 0.00% | 0.68% | — |
 | 🟢 | Egyptian Tax Authority | Government | 100% | 99.38% | 99.45% | 2251 ms |
-| 🔴 | CAPMAS | Government | 83.33% | 96.89% | 91.68% | 2868 ms |
+| 🟢 | CAPMAS | Government | 84.61% | 96.91% | 91.69% | 2868 ms |
 | 🟢 | Vodafone Egypt | Telecom | 100% | 100% | 99.86% | 2643 ms |
 | 🟢 | Orange Egypt | Telecom | 100% | 100% | 100% | 2972 ms |
-| 🔴 | e& Egypt | Telecom | 0.00% | 40.37% | 86.90% | 3062 ms |
+| 🔴 | e& Egypt | Telecom | 0.00% | 40.12% | 86.78% | 3062 ms |
 | 🟢 | WE (Telecom Egypt) | Telecom | 100% | 100% | 100% | 5866 ms |
 | 🟢 | EgyptAir | Travel | 100% | 100% | 99.86% | 3041 ms |
 | 🟢 | Al-Ahram | News | 100% | 100% | 100% | 2813 ms |
-| 🔴 | Youm7 | News | 0.00% | 86.33% | 97.00% | 3701 ms |
+| 🔴 | Youm7 | News | 0.00% | 85.80% | 96.87% | 3701 ms |
 | 🟢 | Masrawy | News | 100% | 100% | 100% | 3091 ms |
 | 🟢 | Cairo University | Education | 100% | 100% | 99.05% | 3948 ms |
 
@@ -30,7 +30,7 @@ _Last check: 2027-01-02T10:25:56Z_
 
 | Site | Started (UTC) | Resolved (UTC) | Cause |
 |---|---|---|---|
-| CAPMAS | 2027-01-02T10:25:56Z | ongoing | Connect Timeout Error (attempted address: www.capmas.gov.eg:443, timeout: 10000ms) |
+| CAPMAS | 2027-01-02T10:25:56Z | 2027-01-02T11:01:17Z | Connect Timeout Error (attempted address: www.capmas.gov.eg:443, timeout: 10000ms) |
 | CAPMAS | 2027-01-02T06:16:34Z | 2027-01-02T07:07:09Z | Connect Timeout Error (attempted address: www.capmas.gov.eg:443, timeout: 10000ms) |
 | Fawry | 2027-01-01T19:16:45Z | 2027-01-01T20:07:16Z | Timeout after 15000ms |
 | Youm7 | 2027-01-01T14:11:50Z | ongoing | Unexpected status 503 |
